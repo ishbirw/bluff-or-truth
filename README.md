@@ -17,7 +17,7 @@ npm start
 2. Each player scans the QR code and joins from their phone. Phones and laptop must be on the same Wi-Fi.
 3. With 3 to 8 phones connected, press **Start game**.
 
-Without an API key, the game runs on the built-in deck of 100 topics in `data/deck.json`, and the server says so in the terminal. No key or subscription is needed for that.
+Without an API key, the game runs on the built-in deck of 117 topics in `data/deck.json`, and the server says so in the terminal. No key or subscription is needed for that.
 
 ## How a game flows
 
@@ -80,7 +80,7 @@ The tests cover the game rules, the AI reply checks and a full round played over
 - `server.js`: HTTP and WebSocket server. Owns the AI calls and the round flow.
 - `lib/game.js`: pure game logic (no I/O, no timers).
 - `lib/ai.js`: Claude calls, reply checks, and the built-in fallback.
-- `data/deck.json`: 100 built-in topics with three questions each (300 in total). A question is two truths, one bluff and an explanation. Used without an API key or when a call fails.
+- `data/deck.json`: 117 built-in topics with five questions each (585 in total). A question is two truths, one bluff and an explanation. Used without an API key or when a call fails.
 - `public/host.html`, `host.js`: projector screen.
 - `public/play.html`, `play.js`: phone screen.
 - `public/style.css`: shared styles.
