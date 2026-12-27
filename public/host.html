@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="host-page">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,7 +11,7 @@
     <span class="logo-mark" aria-hidden="true">?</span>
     <h1>Bluff or Truth</h1>
     <p id="status" class="status" aria-live="polite"></p>
-    <button id="mute" class="ghost" aria-pressed="false">Sound: on</button>
+    <button id="mute" class="ghost">Sound: on</button>
     <button id="endGame" class="ghost" hidden>End game</button>
   </header>
 
@@ -72,6 +72,8 @@
       <button id="skip" class="ghost" hidden>Skip this round</button>
     </aside>
   </main>
+
+  <p id="banner" class="banner" role="alert" hidden></p>
 
   <dialog id="confirmEnd" class="confirm" aria-labelledby="confirmTitle">
     <h2 id="confirmTitle">End this game?</h2>

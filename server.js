@@ -103,7 +103,8 @@ function sendTo(client, payload) {
 function broadcast() {
   for (const client of clients) {
     const viewer = { role: client.role, token: client.token };
-    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice: noticeText() } });
+    const notice = client.role === 'host' ? noticeText() : problem;
+    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice } });
   }
 }
 

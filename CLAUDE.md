@@ -39,10 +39,11 @@ Phases advance automatically when every connected phone has voted. The host can 
 - **Use `textContent`, not `innerHTML`,** for anything a player or Claude wrote.
 - **Keep screen-reader support:** live regions on status text, and labels on buttons.
 - **Respect `prefers-reduced-motion`** for any new animation.
+- **Size host styles in `rem`** so they scale on a TV, and keep every host screen within 1280×720 with 8 players.
 
 ## Known gaps
 
 - Claude can write a "true" fact that is wrong. The reveal shows an explanation, and the host can skip a round.
 - The host screen has no authentication. Anyone on the same network who connects as the host can control the game.
 - Player-submitted topics are planned for a second version. Keep the topic source in `lib/ai.js` so that can be added without rewriting the round flow.
-- Visual changes have been checked by tests and syntax only, not in a browser, unless noted in a commit message.
+- Layouts were checked in a desktop browser at 1280×720, 1920×1080 and an emulated phone with 8 players, not on a real TV or phone.

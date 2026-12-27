@@ -10,6 +10,15 @@
   let token = localStorage.getItem(TOKEN_KEY);
   let rejected = false;
 
+  // Errors and connection trouble. With no duration the message stays until cleared.
+  let bannerTimer = null;
+  function banner(text, duration) {
+    clearTimeout(bannerTimer);
+    $('banner').textContent = text;
+    $('banner').hidden = !text;
+    if (duration) bannerTimer = setTimeout(() => banner(''), duration);
+  }
+
   function connect() {
     const scheme = location.protocol === 'https:' ? 'wss' : 'ws';
     const query = token ? `&token=${encodeURIComponent(token)}` : '';
@@ -17,20 +26,27 @@
     socket.addEventListener('message', (event) => {
       const msg = JSON.parse(event.data);
       if (msg.type === 'joined') {
+        rejected = false;
+        banner('');
         token = msg.token;
         localStorage.setItem(TOKEN_KEY, token);
       }
       if (msg.type === 'state') render(msg.state);
       if (msg.type === 'error') {
-        $('me').textContent = msg.error;
         if (msg.error.includes('already started') || msg.error.includes('full')) {
           rejected = true;
+          banner('');
+          $('notInGameReason').textContent = `${msg.error}.`;
           showOnly('notInGame');
+        } else {
+          banner(msg.error, 4000);
         }
       }
     });
+    // A refused phone keeps trying, so it gets in when the lobby reopens
     socket.addEventListener('close', () => {
-      if (!rejected) setTimeout(connect, 1000);
+      if (!rejected) banner('Connection lost. Reconnecting…');
+      setTimeout(connect, rejected ? 3000 : 1000);
     });
   }
 
@@ -59,28 +75,33 @@
     return button;
   }
 
+  function renderChoices(box, labels, selected, onPress, lettered) {
+    const key = JSON.stringify(labels);
+    if (box.dataset.key !== key) {
+      box.dataset.key = key;
+      box.replaceChildren(
+        ...labels.map((label, i) => choiceButton(label, false, () => onPress(i), lettered ? LETTERS[i] : null))
+      );
+    }
+    [...box.children].forEach((button, i) => button.setAttribute('aria-pressed', selected === i ? 'true' : 'false'));
+  }
+
   function renderTopics(state) {
     const box = $('topicButtons');
-    box.replaceChildren();
     const connected = state.players.filter((p) => p.connected);
     const voted = connected.filter((p) => p.voted).length;
     if (!state.topicOptions) {
+      renderChoices(box, [], null, null, false);
       $('topicsHint').textContent = 'Claude is thinking up topics…';
       return;
     }
     $('topicsHint').textContent = `${voted} of ${connected.length} voted`;
-    state.topicOptions.forEach((topic, i) => {
-      box.append(choiceButton(topic, state.you && state.you.topicVote === i, () => send('voteTopic', { index: i })));
-    });
+    renderChoices(box, state.topicOptions, state.you ? state.you.topicVote : null, (index) => send('voteTopic', { index }), false);
   }
 
   function renderVote(state) {
-    const box = $('voteButtons');
-    box.replaceChildren();
-    (state.statements || []).forEach((text, i) => {
-      const pressed = Boolean(state.you) && state.you.guess === i;
-      box.append(choiceButton(text, pressed, () => send('voteBluff', { index: i }), LETTERS[i]));
-    });
+    const selected = state.you ? state.you.guess : null;
+    renderChoices($('voteButtons'), state.statements || [], selected, (index) => send('voteBluff', { index }), true);
   }
 
   function renderReveal(state) {
@@ -115,7 +136,8 @@
     const summary = state.summary || { roundsPlayed: 0, leaderboard: [] };
     const mine = summary.leaderboard.find((row) => row.isYou);
     $('winner').textContent = `${state.winner} wins!`;
-    const rank = mine ? ` You finished #${mine.rank} with ${mine.score} of ${mine.answered} right.` : '';
+    const record = mine && mine.answered ? ` with ${mine.score} of ${mine.answered} right` : '';
+    const rank = mine ? ` You finished #${mine.rank}${record}.` : '';
     $('gameStats').textContent = `${summary.roundsPlayed} round${summary.roundsPlayed === 1 ? '' : 's'} played.${rank}`;
     renderLeaderboard($('leaderboard'), summary.leaderboard);
   }
@@ -154,7 +176,6 @@
   function syncMute() {
     const muted = window.BluffSound ? window.BluffSound.isMuted() : false;
     $('mute').textContent = muted ? 'Sound: off' : 'Sound: on';
-    $('mute').setAttribute('aria-pressed', muted ? 'true' : 'false');
   }
 
   function renderStatus(state) {

@@ -6,15 +6,28 @@
   const $ = (id) => document.getElementById(id);
   let socket = null;
 
+  // Errors and connection trouble. With no duration the message stays until cleared.
+  let bannerTimer = null;
+  function banner(text, duration) {
+    clearTimeout(bannerTimer);
+    $('banner').textContent = text;
+    $('banner').hidden = !text;
+    if (duration) bannerTimer = setTimeout(() => banner(''), duration);
+  }
+
   function connect() {
     const scheme = location.protocol === 'https:' ? 'wss' : 'ws';
     socket = new WebSocket(`${scheme}://${location.host}/ws?role=host`);
     socket.addEventListener('message', (event) => {
       const msg = JSON.parse(event.data);
       if (msg.type === 'state') render(msg.state);
-      if (msg.type === 'error') $('status').textContent = msg.error;
+      if (msg.type === 'error') banner(msg.error, 4000);
     });
-    socket.addEventListener('close', () => setTimeout(connect, 1000));
+    socket.addEventListener('open', () => banner(''));
+    socket.addEventListener('close', () => {
+      banner('Connection lost. Reconnecting…');
+      setTimeout(connect, 1000);
+    });
   }
 
   function send(type) {
@@ -102,7 +115,6 @@
   function syncMute() {
     const muted = window.BluffSound ? window.BluffSound.isMuted() : false;
     $('mute').textContent = muted ? 'Sound: off' : 'Sound: on';
-    $('mute').setAttribute('aria-pressed', muted ? 'true' : 'false');
   }
 
   function renderScores(state) {

@@ -11,18 +11,10 @@
     <span class="logo-mark" aria-hidden="true">?</span>
     <h1>Bluff or Truth</h1>
     <p id="me" class="status" aria-live="polite"></p>
-    <button id="mute" class="ghost" aria-pressed="false">Sound: on</button>
+    <button id="mute" class="ghost">Sound: on</button>
   </header>
 
   <p id="notice" class="notice" role="status" hidden></p>
-
-  <form id="nameForm" class="name-form">
-    <label for="nameInput">Your name</label>
-    <div class="row">
-      <input id="nameInput" maxlength="16" autocomplete="off" placeholder="Your name">
-      <button type="submit" class="ghost">Save</button>
-    </div>
-  </form>
 
   <main>
     <section id="lobby" hidden>
@@ -60,10 +52,20 @@
     </section>
 
     <section id="notInGame" hidden>
-      <p class="big">This game has already started.</p>
-      <p>Ask the host to end it, then join the next one.</p>
+      <p class="big" id="notInGameReason">This game has already started.</p>
+      <p>Ask the host to end it. This phone joins by itself once the lobby opens.</p>
     </section>
   </main>
+
+  <form id="nameForm" class="name-form">
+    <label for="nameInput">Your name</label>
+    <div class="row">
+      <input id="nameInput" maxlength="16" autocomplete="off" placeholder="Your name">
+      <button type="submit" class="ghost">Save</button>
+    </div>
+  </form>
+
+  <p id="banner" class="banner" role="alert" hidden></p>
 
   <script src="sound.js"></script>
   <script src="fx.js"></script>
