@@ -77,7 +77,7 @@ test('a full round over the network: topics, statements, votes, reveal and score
   send(host, { type: 'start' });
   const topicsState = await waitForState(host, (s) => s.phase === 'topics' && s.topicOptions, 'topic grid');
   assert.equal(topicsState.topicOptions.length, 6);
-  assert.equal(topicsState.notice.includes('ANTHROPIC_API_KEY'), true);
+  assert.equal(topicsState.notice, '');
 
   // Every phone votes for the first topic. The vote locks itself when all have voted.
   for (const phone of phones) send(phone, { type: 'voteTopic', index: 0 });

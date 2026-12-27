@@ -17,7 +17,7 @@ npm start
 2. Each player scans the QR code and joins from their phone. Phones and laptop must be on the same Wi-Fi.
 3. With 3 to 8 phones connected, press **Start game**.
 
-Without an API key, the game runs on the built-in deck of 100 topics in `data/deck.json`, and the host screen says so. No key or subscription is needed for that.
+Without an API key, the game runs on the built-in deck of 100 topics in `data/deck.json`, and the server says so in the terminal. No key or subscription is needed for that.
 
 ## How a game flows
 
@@ -25,7 +25,7 @@ Without an API key, the game runs on the built-in deck of 100 topics in `data/de
 2. **Topic vote.** The host screen shows six topics, and each phone votes for one. The vote locks when every connected phone has voted, or when the host presses **Lock topic vote**. Ties are broken at random.
 3. **Statements.** The winning topic is turned into three statements, two true and one bluff. With an API key, Claude writes them. Without one, the server picks an unused question for that topic from `data/deck.json`. If statements cannot be made, the round is skipped and the host sees a notice.
 4. **Bluff vote.** Phones show the three statements. Players tap the one they think is the bluff. They can change their answer until the reveal. The vote reveals itself when every connected phone has voted, or when the host presses **Reveal the bluff**.
-5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. After 12 seconds the game moves on by itself; the host can press the button to move on sooner. Set `REVEAL_SECONDS` to change the delay.
+5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. After 5 seconds the game moves on by itself; the host can press the button to move on sooner. Set `REVEAL_SECONDS` to change the delay.
 6. **End.** The game ends when a player reaches the points to win: 3, 5 (default), 7 or 10, picked on the host screen in the lobby. If more than one gets there in the same round, the one with the better share of right answers wins, and equals are joint winners. The host can then press **Back to lobby**. Scores reset, and phones that dropped out are removed.
 
 The end screen shows the winner, the number of rounds played and a leaderboard. Each player's score is shown with how many of their answers were right, and ties share a rank. Phones show the player's own finish.
@@ -44,7 +44,7 @@ The host can **Skip this round** at any time before the reveal. A skipped round 
    ANTHROPIC_API_KEY=sk-ant-...
    ```
 
-4. Restart the server (`npm start`). The host screen no longer shows the built-in-facts notice when the key loads.
+4. Restart the server (`npm start`). The terminal no longer prints the built-in-facts message when the key loads.
 
 Notes:
 - `.env` is git-ignored, so the key is never committed. Do not paste the key into code, the README or chat.

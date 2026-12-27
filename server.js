@@ -13,18 +13,13 @@ const { createAI } = require('./lib/ai');
 
 const PORT = Number(process.env.PORT) || 3000;
 // How long the answer stays up before the game moves on by itself.
-const REVEAL_MS = (Number(process.env.REVEAL_SECONDS) || 12) * 1000;
+const REVEAL_MS = (Number(process.env.REVEAL_SECONDS) || 5) * 1000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const game = new Game();
 const ai = createAI();
-// Notices shown on the host screen: the AI status, plus any round that was skipped.
-const offlineNotice = ai.hasAI ? '' : 'No ANTHROPIC_API_KEY set: using the built-in facts.';
+// Shown on screen when a round had to be skipped.
 let problem = '';
-
-function noticeText() {
-  return [offlineNotice, problem].filter(Boolean).join(' ');
-}
 
 // Connected clients: { ws, role, token }.
 const clients = new Set();
@@ -107,8 +102,7 @@ function broadcast() {
   const nextInMs = revealRound === null ? null : Math.max(0, revealEndsAt - Date.now());
   for (const client of clients) {
     const viewer = { role: client.role, token: client.token };
-    const notice = client.role === 'host' ? noticeText() : problem;
-    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice, nextInMs } });
+    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice: problem, nextInMs } });
   }
 }
 
@@ -298,7 +292,7 @@ if (require.main === module) {
     console.log(`Bluff or Truth running on port ${PORT}`);
     console.log(`Host screen:      http://localhost:${PORT}/`);
     console.log(`Phones join at:   http://${lanAddress()}:${PORT}/play`);
-    if (offlineNotice) console.log(offlineNotice);
+    if (!ai.hasAI) console.log('No ANTHROPIC_API_KEY set: using the built-in facts.');
   });
 }
 

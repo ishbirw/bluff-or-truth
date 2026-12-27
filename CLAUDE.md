@@ -26,7 +26,7 @@ Node 20 or later. Dependencies: `ws`, `qrcode`, `@anthropic-ai/sdk`.
 
 `lobby` → `topics` (vote on a grid) → `generating` (Claude writes statements) → `vote` (guess the bluff) → `reveal` (score) → `topics` … → `ended`.
 
-Phases advance automatically when every connected phone has voted. The host can lock a vote, skip a round, or go to the next round. The reveal screen advances on a server timer (`REVEAL_SECONDS`, default 12). Vote counts per statement are not shown. The host picks the points to win in the lobby (default 5).
+Phases advance automatically when every connected phone has voted. The host can lock a vote, skip a round, or go to the next round. The reveal screen advances on a server timer (`REVEAL_SECONDS`, default 5). Vote counts per statement are not shown. The host picks the points to win in the lobby (default 5).
 
 ## Rules for changing this code
 
