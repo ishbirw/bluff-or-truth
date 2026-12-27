@@ -256,3 +256,35 @@ test('shuffle returns a permutation and leaves the input alone', () => {
   assert.deepEqual(input, [1, 2, 3, 4, 5]);
   assert.equal(TOPICS.length, TOPIC_COUNT);
 });
+
+test('the end-of-game summary ranks players, counts answers and rounds, and hides tokens', () => {
+  const { game, tokens } = gameWithPlayers(3, { winScore: 1 });
+  startRoundToVote(game, tokens);
+  const right = game.round.fakeIndex;
+  const wrong = (right + 1) % 3;
+  assert.equal(game.voteBluff(tokens[0], right).ok, true);
+  assert.equal(game.voteBluff(tokens[1], wrong).ok, true);
+  assert.equal(game.voteBluff(tokens[2], wrong).ok, true);
+  game.closeVote();
+  assert.equal(game.next().ended, true);
+
+  const view = game.viewFor({ role: 'player', token: tokens[1] });
+  assert.equal(view.summary.roundsPlayed, 1);
+  assert.equal(view.summary.winner, 'Player 1');
+  assert.deepEqual(
+    view.summary.leaderboard.map((row) => [row.rank, row.name, row.score, row.answered, row.isYou]),
+    [
+      [1, 'Player 1', 1, 1, false],
+      [2, 'Player 2', 0, 1, true],
+      [2, 'Player 3', 0, 1, false],
+    ],
+  );
+  assert.equal(view.summary.leaderboard[0].accuracy, 1);
+  assert.ok(!JSON.stringify(view.summary).includes('token-'));
+});
+
+test('the summary is only sent once the game has ended', () => {
+  const { game, tokens } = gameWithPlayers(3);
+  startRoundToVote(game, tokens);
+  assert.equal(game.viewFor({ role: 'host' }).summary, undefined);
+});

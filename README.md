@@ -28,6 +28,10 @@ Without an API key, the game runs on the built-in deck of 100 topics in `data/de
 5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. The host presses **Next round**, or **Finish game** if the game is over.
 6. **End.** The game ends when a player reaches 5 points and is strictly ahead. A tie at the top carries on. The host can then press **Back to lobby**. Scores reset, and phones that dropped out are removed.
 
+The end screen shows the winner, the number of rounds played and a leaderboard. Each player's score is shown with how many of their answers were right, and ties share a rank. Phones show the player's own finish.
+
+Sound effects play on the host screen and on phones. Each screen has a **Sound** button to mute them. The sounds are made in the browser, so there are no audio files.
+
 The host can **Skip this round** at any time before the reveal. A skipped round scores nothing. **End game** returns to the lobby at any time.
 
 ## Adding your API key

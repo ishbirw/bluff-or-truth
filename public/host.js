@@ -38,6 +38,72 @@
     return `${n} ${word}${n === 1 ? '' : 's'}`;
   }
 
+  function renderLeaderboard(list, rows) {
+    list.replaceChildren();
+    for (const row of rows) {
+      const item = el('li', null, row.rank === 1 ? 'top' : '');
+      item.append(el('span', `#${row.rank}`, 'rank'));
+      item.append(el('span', row.name, 'score-name'));
+      item.append(el('span', plural(row.score, 'point'), 'score-value'));
+      item.append(el('span', row.answered ? `${row.score} of ${row.answered} right` : 'no votes', 'hint'));
+      list.append(item);
+    }
+  }
+
+  function renderEnded(state) {
+    const summary = state.summary || { roundsPlayed: 0, leaderboard: [] };
+    $('winnerText').textContent = `${state.winner} wins!`;
+    $('gameStats').textContent = `${plural(summary.roundsPlayed, 'round')} played. First to ${state.winScore}.`;
+    renderLeaderboard($('leaderboard'), summary.leaderboard);
+  }
+
+  // Sound cues for what just changed on the host screen. The first state after
+  // page load is only recorded, so reloading the page does not play anything.
+  let previous = null;
+
+  function countVoted(state) {
+    return state.players.filter((p) => p.connected && p.voted).length;
+  }
+
+  function playCues(state) {
+    const now = {
+      phase: state.phase,
+      joined: state.players.filter((p) => p.connected).length,
+      voted: countVoted(state),
+    };
+    const before = previous;
+    previous = now;
+    if (!before) return;
+    const sound = window.BluffSound;
+    if (!sound) return;
+
+    if (now.phase === 'lobby' && now.joined > before.joined) sound.play('join');
+    if (now.phase !== before.phase) {
+      const wasRound = ['topics', 'generating', 'vote'].includes(before.phase);
+      if (now.phase === 'topics') {
+        if (before.phase === 'lobby') sound.play('start');
+        else if (wasRound) sound.play('skip');
+        else sound.play('round');
+      } else if (now.phase === 'generating') {
+        sound.play('round');
+      } else if (now.phase === 'vote') {
+        sound.play('round');
+      } else if (now.phase === 'reveal') {
+        sound.play('drumroll');
+      } else if (now.phase === 'ended') {
+        sound.play('win');
+      }
+    } else if (now.voted > before.voted && (now.phase === 'topics' || now.phase === 'vote')) {
+      sound.play('vote');
+    }
+  }
+
+  function syncMute() {
+    const muted = window.BluffSound ? window.BluffSound.isMuted() : false;
+    $('mute').textContent = muted ? 'Sound: off' : 'Sound: on';
+    $('mute').setAttribute('aria-pressed', muted ? 'true' : 'false');
+  }
+
   function renderScores(state) {
     const list = $('scores');
     list.replaceChildren();
@@ -112,6 +178,7 @@
   }
 
   function render(state) {
+    playCues(state);
     const phase = state.phase;
     const sectionFor = { lobby: 'lobby', topics: 'topics', generating: 'generating', vote: 'vote', reveal: 'reveal', ended: 'ended' };
     showOnly(sectionFor[phase] || 'lobby');
@@ -128,10 +195,16 @@
     if (phase === 'generating') $('genTitle').textContent = `Writing statements about “${state.topic}”…`;
     if (phase === 'vote') renderVote(state);
     if (phase === 'reveal') renderReveal(state);
-    if (phase === 'ended') $('winnerText').textContent = `${state.winner} wins!`;
+    if (phase === 'ended') renderEnded(state);
 
     renderScores(state);
   }
+
+  $('mute').addEventListener('click', () => {
+    if (window.BluffSound) window.BluffSound.toggle();
+    syncMute();
+  });
+  syncMute();
 
   $('start').addEventListener('click', () => send('start'));
   $('closeTopics').addEventListener('click', () => send('closeTopics'));

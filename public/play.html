@@ -10,6 +10,7 @@
   <header class="top">
     <h1>Bluff or Truth</h1>
     <p id="me" class="status" aria-live="polite"></p>
+    <button id="mute" class="ghost" aria-pressed="false">Sound: on</button>
   </header>
 
   <p id="notice" class="notice" role="status" hidden></p>
@@ -52,6 +53,9 @@
 
     <section id="ended" hidden>
       <p id="winner" class="big" aria-live="polite"></p>
+      <p id="gameStats" class="hint"></p>
+      <h3>Leaderboard</h3>
+      <ol id="leaderboard" class="leaderboard"></ol>
     </section>
 
     <section id="notInGame" hidden>
@@ -60,6 +64,7 @@
     </section>
   </main>
 
+  <script src="sound.js"></script>
   <script src="play.js"></script>
 </body>
 </html>

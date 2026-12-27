@@ -147,6 +147,31 @@ button.ghost { background: transparent; }
 .score-value { font-weight: 800; font-size: 1.2rem; color: var(--accent); }
 .correct { color: var(--truth); font-weight: 800; }
 
+/* ----- end-game leaderboard (host and phone) ----- */
+
+.leaderboard { list-style: none; padding: 0; margin: 0.5rem 0 1.25rem; display: grid; gap: 0.5rem; }
+.leaderboard li {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto auto;
+  gap: 0.8rem;
+  align-items: center;
+  background: #2a2e3b;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+}
+.leaderboard .rank { font-weight: 800; color: var(--muted); }
+.leaderboard li.top { border-color: var(--accent); background: #3a3218; }
+.leaderboard li.top .rank { color: var(--accent); }
+.leaderboard li.you .score-name { text-decoration: underline; text-underline-offset: 3px; }
+.leaderboard .score-value { white-space: nowrap; }
+.leaderboard .hint { white-space: nowrap; }
+body.play .leaderboard li { grid-template-columns: 2.5rem 1fr auto; }
+body.play .leaderboard .hint { display: none; }
+
+#mute { white-space: nowrap; }
+body.play section h3, .host section h3 { margin: 0.5rem 0 0.3rem; color: var(--muted); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
 /* ----- phone ----- */
 
 body.play { padding: 0 0 2rem; }

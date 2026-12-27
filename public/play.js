@@ -99,6 +99,61 @@
     $('explanation').textContent = state.explanation || '';
   }
 
+  function renderLeaderboard(list, rows) {
+    list.replaceChildren();
+    for (const row of rows) {
+      const item = el('li', null, (row.isYou ? 'you' : '') + (row.rank === 1 ? ' top' : ''));
+      item.append(el('span', `#${row.rank}`, 'rank'));
+      item.append(el('span', row.isYou ? `${row.name} (you)` : row.name, 'score-name'));
+      item.append(el('span', `${row.score} pt${row.score === 1 ? '' : 's'}`, 'score-value'));
+      list.append(item);
+    }
+  }
+
+  function renderEnded(state) {
+    const summary = state.summary || { roundsPlayed: 0, leaderboard: [] };
+    const mine = summary.leaderboard.find((row) => row.isYou);
+    $('winner').textContent = `${state.winner} wins!`;
+    const rank = mine ? ` You finished #${mine.rank} with ${mine.score} of ${mine.answered} right.` : '';
+    $('gameStats').textContent = `${summary.roundsPlayed} round${summary.roundsPlayed === 1 ? '' : 's'} played.${rank}`;
+    renderLeaderboard($('leaderboard'), summary.leaderboard);
+  }
+
+  // Sound cues for what changed on this phone. The first state after page load
+  // is only recorded, so reloading does not play anything.
+  let previous = null;
+
+  function playCues(state) {
+    const you = state.you;
+    const now = {
+      phase: state.phase,
+      topicVote: you ? you.topicVote : null,
+      guess: you ? you.guess : null,
+    };
+    const before = previous;
+    previous = now;
+    if (!before || !you) return;
+    const sound = window.BluffSound;
+    if (!sound) return;
+
+    if (now.phase !== before.phase) {
+      if (now.phase === 'vote') sound.play('round');
+      if (now.phase === 'reveal') sound.play(you.result === 'correct' ? 'correct' : 'wrong');
+      if (now.phase === 'ended') sound.play('win');
+    } else if (
+      (now.topicVote !== null && now.topicVote !== before.topicVote) ||
+      (now.guess !== null && now.guess !== before.guess)
+    ) {
+      sound.play('vote');
+    }
+  }
+
+  function syncMute() {
+    const muted = window.BluffSound ? window.BluffSound.isMuted() : false;
+    $('mute').textContent = muted ? 'Sound: off' : 'Sound: on';
+    $('mute').setAttribute('aria-pressed', muted ? 'true' : 'false');
+  }
+
   function renderStatus(state) {
     const you = state.you;
     if (!you) return '';
@@ -106,6 +161,7 @@
   }
 
   function render(state) {
+    playCues(state);
     $('notice').textContent = state.notice || '';
     $('notice').hidden = !state.notice;
     $('me').textContent = renderStatus(state);
@@ -134,9 +190,15 @@
     }
     if (phase === 'ended') {
       showOnly('ended');
-      $('winner').textContent = `${state.winner} wins! Final score: ${state.you.score}`;
+      renderEnded(state);
     }
   }
+
+  $('mute').addEventListener('click', () => {
+    if (window.BluffSound) window.BluffSound.toggle();
+    syncMute();
+  });
+  syncMute();
 
   $('nameForm').addEventListener('submit', (event) => {
     event.preventDefault();
