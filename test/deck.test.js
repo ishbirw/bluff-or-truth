@@ -14,9 +14,9 @@ test('the deck has about 100 topics, all different', () => {
   assert.equal(new Set(names).size, names.length, 'topic names must be unique');
 });
 
-test('every topic has at least two questions', () => {
+test('every topic has at least three questions', () => {
   for (const entry of deck.topics) {
-    assert.ok(entry.questions.length >= 2, `"${entry.topic}" has ${entry.questions.length} question(s)`);
+    assert.ok(entry.questions.length >= 3, `"${entry.topic}" has ${entry.questions.length} question(s)`);
   }
 });
 

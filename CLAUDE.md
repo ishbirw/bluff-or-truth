@@ -17,7 +17,7 @@ Node 20 or later. Dependencies: `ws`, `qrcode`, `@anthropic-ai/sdk`.
 - `server.js`: HTTP + WebSocket server. Owns the AI calls and advances the round when they finish. Routes messages by role and sends each viewer its own state.
 - `lib/game.js`: pure game logic. No I/O, no timers. Owns phases, voting, scoring, end conditions and per-viewer state (`viewFor`).
 - `lib/ai.js`: Claude calls (model `claude-haiku-5-5`). Replies are checked before use. Falls back to the built-in deck on failure.
-- `data/deck.json`: 100 built-in topics with two questions each. A question is two truths, one bluff and an explanation. Used when there is no API key or a call fails.
+- `data/deck.json`: 100 built-in topics with three questions each (300 in total). A question is two truths, one bluff and an explanation. Used when there is no API key or a call fails.
 - `public/host.html` + `host.js`: projector screen.
 - `public/play.html` + `play.js`: phone screen.
 - `public/style.css`: shared styles.

@@ -76,7 +76,7 @@ The tests cover the game rules, the AI reply checks and a full round played over
 - `server.js`: HTTP and WebSocket server. Owns the AI calls and the round flow.
 - `lib/game.js`: pure game logic (no I/O, no timers).
 - `lib/ai.js`: Claude calls, reply checks, and the built-in fallback.
-- `data/deck.json`: 100 built-in topics with two questions each. A question is two truths, one bluff and an explanation. Used without an API key or when a call fails.
+- `data/deck.json`: 100 built-in topics with three questions each (300 in total). A question is two truths, one bluff and an explanation. Used without an API key or when a call fails.
 - `public/host.html`, `host.js`: projector screen.
 - `public/play.html`, `play.js`: phone screen.
 - `public/style.css`: shared styles.
