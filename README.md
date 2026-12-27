@@ -25,8 +25,8 @@ Without an API key, the game runs on the built-in deck of 100 topics in `data/de
 2. **Topic vote.** The host screen shows six topics, and each phone votes for one. The vote locks when every connected phone has voted, or when the host presses **Lock topic vote**. Ties are broken at random.
 3. **Statements.** The winning topic is turned into three statements, two true and one bluff. With an API key, Claude writes them. Without one, the server picks an unused question for that topic from `data/deck.json`. If statements cannot be made, the round is skipped and the host sees a notice.
 4. **Bluff vote.** Phones show the three statements. Players tap the one they think is the bluff. They can change their answer until the reveal. The vote reveals itself when every connected phone has voted, or when the host presses **Reveal the bluff**.
-5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. The host presses **Next round**, or **Finish game** if the game is over.
-6. **End.** The game ends when a player reaches 5 points and is strictly ahead. A tie at the top carries on. The host can then press **Back to lobby**. Scores reset, and phones that dropped out are removed.
+5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. After 12 seconds the game moves on by itself; the host can press the button to move on sooner. Set `REVEAL_SECONDS` to change the delay.
+6. **End.** The game ends when a player reaches 5 points. If more than one gets there in the same round, the one with the better share of right answers wins, and equals are joint winners. The host can then press **Back to lobby**. Scores reset, and phones that dropped out are removed.
 
 The end screen shows the winner, the number of rounds played and a leaderboard. Each player's score is shown with how many of their answers were right, and ties share a rank. Phones show the player's own finish.
 
@@ -59,7 +59,7 @@ Notes:
 2. **Statements.** Claude writes three statements about the winning topic. The projector shows them as A, B and C.
 3. **Vote.** Players tap the statement they think is the bluff. They can change their vote until the host reveals.
 4. **Reveal.** The bluff is shown with a short explanation. Each player's answer is marked right or wrong.
-5. **Scoring.** One point for each correct vote. The first player who gets 5 points and is clearly ahead wins.
+5. **Scoring.** One point for each correct vote. The first player to get 5 points wins.
 
 The host can **Skip this round** before the reveal. A skipped round scores nothing. The host can also **End game** at any time to return to the lobby.
 

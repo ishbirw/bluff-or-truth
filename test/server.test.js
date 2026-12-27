@@ -16,7 +16,7 @@ let child;
 
 before(async () => {
   child = spawn(process.execPath, [path.join(ROOT, 'server.js')], {
-    env: { ...process.env, PORT: String(PORT), ANTHROPIC_API_KEY: '' },
+    env: { ...process.env, PORT: String(PORT), ANTHROPIC_API_KEY: '', REVEAL_SECONDS: '1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   await new Promise((resolve, reject) => {
@@ -112,8 +112,7 @@ test('a full round over the network: topics, statements, votes, reveal and score
   assert.equal(phoneReveal.fakeIndex, revealState.fakeIndex);
   assert.equal(phoneReveal.you.result, revealState.fakeIndex === 0 ? 'correct' : 'wrong');
 
-  // Host moves on to the next round.
-  send(host, { type: 'next' });
+  // The game moves on to the next round by itself.
   const nextRound = await waitForState(host, (s) => s.phase === 'topics' && s.roundNumber === 2, 'round two');
   assert.equal(nextRound.phase, 'topics');
 

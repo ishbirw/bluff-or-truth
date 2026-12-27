@@ -162,7 +162,7 @@ test('next() opens a new topic round', () => {
   assert.equal(game.roundNumber, 2);
 });
 
-test('the game ends once one player is clearly ahead on the win score', () => {
+test('the game ends once a player reaches the win score', () => {
   const { game, tokens } = gameWithPlayers(3, { winScore: 1 });
   startRoundToVote(game, tokens);
   const fake = game.round.fakeIndex;
@@ -176,14 +176,36 @@ test('the game ends once one player is clearly ahead on the win score', () => {
   assert.equal(game.winner, 'Player 2');
 });
 
-test('a tie at the top does not end the game until someone pulls ahead', () => {
+test('players who reach the win score together are joint winners', () => {
   const { game, tokens } = gameWithPlayers(3, { winScore: 1 });
-  game.players.get(tokens[0]).score = 1;
-  game.players.get(tokens[1]).score = 1;
   startRoundToVote(game, tokens);
+  const fake = game.round.fakeIndex;
+  game.voteBluff(tokens[0], fake);
+  game.voteBluff(tokens[1], fake);
+  game.voteBluff(tokens[2], (fake + 1) % 3);
   game.closeVote();
-  assert.equal(game.next().ended, false);
-  assert.equal(game.phase, 'topics');
+  assert.equal(game.viewFor({ role: 'host' }).willEnd, true);
+  assert.equal(game.next().ended, true);
+  assert.equal(game.winner, 'Player 1 & Player 2');
+});
+
+test('a tie on the win score goes to the more accurate player', () => {
+  const { game, tokens } = gameWithPlayers(3, { winScore: 2 });
+  Object.assign(game.players.get(tokens[0]), { score: 1, answered: 3 });
+  Object.assign(game.players.get(tokens[1]), { score: 1, answered: 1 });
+  startRoundToVote(game, tokens);
+  game.voteBluff(tokens[0], game.round.fakeIndex);
+  game.voteBluff(tokens[1], game.round.fakeIndex);
+  game.closeVote();
+  assert.equal(game.next().ended, true);
+  assert.equal(game.winner, 'Player 2');
+});
+
+test('vote counts per statement are not sent to any screen', () => {
+  const { game, tokens } = gameWithPlayers(3);
+  startRoundToVote(game, tokens);
+  game.voteBluff(tokens[0], 0);
+  assert.equal(game.viewFor({ role: 'host' }).guessCounts, undefined);
 });
 
 test('skipping a round scores nothing and opens a new one', () => {

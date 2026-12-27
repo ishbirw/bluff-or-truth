@@ -83,6 +83,7 @@
         ...labels.map((label, i) => choiceButton(label, false, () => onPress(i), lettered ? LETTERS[i] : null))
       );
     }
+    [...box.children].forEach((button, i) => button.style.setProperty('--i', i));
     [...box.children].forEach((button, i) => button.setAttribute('aria-pressed', selected === i ? 'true' : 'false'));
   }
 
@@ -135,7 +136,8 @@
   function renderEnded(state) {
     const summary = state.summary || { roundsPlayed: 0, leaderboard: [] };
     const mine = summary.leaderboard.find((row) => row.isYou);
-    $('winner').textContent = `${state.winner} wins!`;
+    const winners = summary.leaderboard.filter((row) => row.rank === 1).length;
+    $('winner').textContent = `${state.winner} ${winners > 1 ? 'win' : 'wins'}!`;
     const record = mine && mine.answered ? ` with ${mine.score} of ${mine.answered} right` : '';
     const rank = mine ? ` You finished #${mine.rank}${record}.` : '';
     $('gameStats').textContent = `${summary.roundsPlayed} round${summary.roundsPlayed === 1 ? '' : 's'} played.${rank}`;
@@ -164,7 +166,7 @@
       if (now.phase === 'reveal') sound.play(you.result === 'correct' ? 'correct' : 'wrong');
       if (now.phase === 'ended') sound.play('win');
       if (now.phase === 'reveal' && you.result === 'correct' && window.Fx) window.Fx.burst(45);
-      if (now.phase === 'ended' && state.winner === you.name && window.Fx) window.Fx.burst(120);
+      if (now.phase === 'ended' && state.summary.leaderboard.some((row) => row.isYou && row.rank === 1) && window.Fx) window.Fx.burst(120);
     } else if (
       (now.topicVote !== null && now.topicVote !== before.topicVote) ||
       (now.guess !== null && now.guess !== before.guess)

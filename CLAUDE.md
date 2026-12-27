@@ -26,7 +26,7 @@ Node 20 or later. Dependencies: `ws`, `qrcode`, `@anthropic-ai/sdk`.
 
 `lobby` → `topics` (vote on a grid) → `generating` (Claude writes statements) → `vote` (guess the bluff) → `reveal` (score) → `topics` … → `ended`.
 
-Phases advance automatically when every connected phone has voted. The host can lock a vote, skip a round, or go to the next round.
+Phases advance automatically when every connected phone has voted. The host can lock a vote, skip a round, or go to the next round. The reveal screen advances on a server timer (`REVEAL_SECONDS`, default 12). Vote counts per statement are not shown.
 
 ## Rules for changing this code
 
@@ -39,6 +39,7 @@ Phases advance automatically when every connected phone has voted. The host can 
 - **Use `textContent`, not `innerHTML`,** for anything a player or Claude wrote.
 - **Keep screen-reader support:** live regions on status text, and labels on buttons.
 - **Respect `prefers-reduced-motion`** for any new animation.
+- **Only rebuild an animated list when its content changes.** State arrives often, and new nodes replay their entry animation.
 - **Size host styles in `rem`** so they scale on a TV, and keep every host screen within 1280×720 with 8 players.
 
 ## Known gaps

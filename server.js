@@ -12,6 +12,8 @@ const { Game } = require('./lib/game');
 const { createAI } = require('./lib/ai');
 
 const PORT = Number(process.env.PORT) || 3000;
+// How long the answer stays up before the game moves on by itself.
+const REVEAL_MS = (Number(process.env.REVEAL_SECONDS) || 12) * 1000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const game = new Game();
@@ -101,11 +103,43 @@ function sendTo(client, payload) {
 }
 
 function broadcast() {
+  syncRevealTimer();
+  const nextInMs = revealRound === null ? null : Math.max(0, revealEndsAt - Date.now());
   for (const client of clients) {
     const viewer = { role: client.role, token: client.token };
     const notice = client.role === 'host' ? noticeText() : problem;
-    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice } });
+    sendTo(client, { type: 'state', state: { ...game.viewFor(viewer), notice, nextInMs } });
   }
+}
+
+// ----- the answer screen moves on by itself -----
+
+let revealRound = null; // id of the round whose countdown is running
+let revealEndsAt = 0;
+let revealTimer = null;
+
+// Starts the countdown when a round reaches reveal, and drops it on leaving.
+function syncRevealTimer() {
+  const id = game.phase === 'reveal' ? game.round.id : null;
+  if (id === revealRound) return;
+  clearTimeout(revealTimer);
+  revealRound = id;
+  if (id === null) return;
+  revealEndsAt = Date.now() + REVEAL_MS;
+  revealTimer = setTimeout(() => {
+    if (!game.isCurrent(id, 'reveal')) return;
+    nextRound();
+    broadcast();
+  }, REVEAL_MS);
+}
+
+function nextRound() {
+  const result = game.next();
+  if (result.ok && !result.ended) {
+    problem = '';
+    loadTopics();
+  }
+  return result;
 }
 
 // ----- round flow: AI calls land back in the game when they finish -----
@@ -168,14 +202,8 @@ function handleHostMessage(msg) {
       return lockTopics();
     case 'closeVote':
       return game.closeVote();
-    case 'next': {
-      const result = game.next();
-      if (result.ok && !result.ended) {
-        problem = '';
-        loadTopics();
-      }
-      return result;
-    }
+    case 'next':
+      return nextRound();
     case 'skip': {
       const result = game.skip();
       if (result.ok) {

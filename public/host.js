@@ -51,21 +51,38 @@
     return `${n} ${word}${n === 1 ? '' : 's'}`;
   }
 
+  // Lists are only rebuilt when their content changes, so entry animations play
+  // once rather than on every state update.
+  function isNew(node, data) {
+    const key = JSON.stringify(data);
+    if (node.dataset.key === key) return false;
+    node.dataset.key = key;
+    node.replaceChildren();
+    return true;
+  }
+
+  // Sets --i, which staggers the entry animation.
+  function stagger(node, i) {
+    node.style.setProperty('--i', i);
+    return node;
+  }
+
   function renderLeaderboard(list, rows) {
-    list.replaceChildren();
+    if (!isNew(list, rows)) return;
     for (const row of rows) {
       const item = el('li', null, row.rank === 1 ? 'top' : '');
       item.append(el('span', `#${row.rank}`, 'rank'));
       item.append(el('span', row.name, 'score-name'));
       item.append(el('span', plural(row.score, 'point'), 'score-value'));
       item.append(el('span', row.answered ? `${row.score} of ${row.answered} right` : 'no votes', 'hint'));
-      list.append(item);
+      list.append(stagger(item, list.children.length));
     }
   }
 
   function renderEnded(state) {
     const summary = state.summary || { roundsPlayed: 0, leaderboard: [] };
-    $('winnerText').textContent = `${state.winner} wins!`;
+    const winners = summary.leaderboard.filter((row) => row.rank === 1).length;
+    $('winnerText').textContent = `${state.winner} ${winners > 1 ? 'win' : 'wins'}!`;
     $('gameStats').textContent = `${plural(summary.roundsPlayed, 'round')} played. First to ${state.winScore}.`;
     renderLeaderboard($('leaderboard'), summary.leaderboard);
   }
@@ -142,7 +159,6 @@
 
   function renderTopics(state) {
     const grid = $('topicGrid');
-    grid.replaceChildren();
     const options = state.topicOptions;
     const connected = state.players.filter((p) => p.connected);
     const voted = connected.filter((p) => p.voted).length;
@@ -150,44 +166,63 @@
       ? `${voted} of ${connected.length} voted. Votes lock automatically when everyone has voted.`
       : 'Claude is thinking up topics…';
     $('closeTopics').disabled = !options;
-    if (!options) return;
+    if (isNew(grid, options)) {
+      (options || []).forEach((topic, i) => {
+        const tile = el('div', null, 'tile');
+        tile.append(el('span', topic, 'tile-name'));
+        tile.append(el('span', null, 'tile-count'));
+        grid.append(stagger(tile, i));
+      });
+    }
     const counts = state.topicCounts || [];
-    options.forEach((topic, i) => {
-      const tile = el('div', null, 'tile');
-      tile.append(el('span', topic, 'tile-name'));
-      tile.append(el('span', plural(counts[i] || 0, 'vote'), 'tile-count'));
-      grid.append(tile);
+    grid.querySelectorAll('.tile-count').forEach((node, i) => {
+      node.textContent = plural(counts[i] || 0, 'vote');
     });
   }
 
-  function renderStatementList(list, statements, counts, fakeIndex) {
-    list.replaceChildren();
+  function renderStatementList(list, statements, fakeIndex) {
+    if (!isNew(list, [statements, fakeIndex])) return;
     statements.forEach((text, i) => {
       const item = el('li', null, 'statement' + (i === fakeIndex ? ' is-bluff' : ''));
       item.append(el('span', LETTERS[i], 'letter'));
       item.append(el('span', text, 'text'));
-      if (counts) item.append(el('span', plural(counts[i] || 0, 'vote'), 'count'));
       if (i === fakeIndex) item.append(el('span', 'BLUFF', 'badge'));
-      list.append(item);
+      list.append(stagger(item, i));
     });
   }
 
   function renderVote(state) {
+    const connected = state.players.filter((p) => p.connected);
     $('voteTopic').textContent = state.topic || '';
-    renderStatementList($('statements'), state.statements || [], state.guessCounts, null);
+    $('voteHint').textContent = `${connected.filter((p) => p.voted).length} of ${connected.length} voted`;
+    renderStatementList($('statements'), state.statements || [], null);
+  }
+
+  // Counts down on the button until the server moves on by itself.
+  let countdown = null;
+
+  function showCountdown(state) {
+    clearInterval(countdown);
+    if (state.phase !== 'reveal') return;
+    const label = state.willEnd ? 'Final results' : 'Next round';
+    const endsAt = Date.now() + state.nextInMs;
+    const tick = () => {
+      $('next').textContent = `${label} (${Math.max(0, Math.ceil((endsAt - Date.now()) / 1000))})`;
+    };
+    tick();
+    countdown = setInterval(tick, 250);
   }
 
   function renderReveal(state) {
-    renderStatementList($('revealStatements'), state.statements || [], null, state.fakeIndex);
+    renderStatementList($('revealStatements'), state.statements || [], state.fakeIndex);
     $('explanation').textContent = state.explanation || '';
     const breakdown = $('breakdown');
-    breakdown.replaceChildren();
-    for (const row of state.breakdown || []) {
+    if (!isNew(breakdown, state.breakdown)) return;
+    (state.breakdown || []).forEach((row, i) => {
       const guess = row.guess === null ? 'no vote' : LETTERS[row.guess];
       const mark = row.guess === null ? '' : row.correct ? ' ✓' : ' ✗';
-      breakdown.append(el('li', `${row.name}: ${guess}${mark}`, row.correct ? 'right' : ''));
-    }
-    $('next').textContent = state.willEnd ? 'Finish game' : 'Next round';
+      breakdown.append(stagger(el('li', `${row.name}: ${guess}${mark}`, row.correct ? 'right' : ''), i));
+    });
   }
 
   function render(state) {
@@ -209,6 +244,7 @@
     if (phase === 'vote') renderVote(state);
     if (phase === 'reveal') renderReveal(state);
     if (phase === 'ended') renderEnded(state);
+    showCountdown(state);
 
     renderScores(state);
   }
