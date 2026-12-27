@@ -92,6 +92,7 @@
         sound.play('drumroll');
       } else if (now.phase === 'ended') {
         sound.play('win');
+        if (window.Fx) window.Fx.burst(120);
       }
     } else if (now.voted > before.voted && (now.phase === 'topics' || now.phase === 'vote')) {
       sound.play('vote');
@@ -212,8 +213,14 @@
   $('next').addEventListener('click', () => send('next'));
   $('skip').addEventListener('click', () => send('skip'));
   $('again').addEventListener('click', () => send('restart'));
-  $('endGame').addEventListener('click', () => {
-    if (window.confirm('End the game and return to the lobby?')) send('restart');
+  // In-page confirmation (a native <dialog>), so no browser popup appears.
+  // Escape and "Keep playing" both cancel.
+  const confirmDialog = $('confirmEnd');
+  $('endGame').addEventListener('click', () => confirmDialog.showModal());
+  $('confirmCancel').addEventListener('click', () => confirmDialog.close());
+  $('confirmOk').addEventListener('click', () => {
+    confirmDialog.close();
+    send('restart');
   });
 
   fetch('/api/join')

@@ -51,8 +51,9 @@
     for (const section of [...SECTIONS, 'notInGame']) $(section).hidden = section !== id;
   }
 
-  function choiceButton(label, pressed, onPress) {
+  function choiceButton(label, pressed, onPress, letter) {
     const button = el('button', label, 'choice');
+    if (letter) button.dataset.letter = letter;
     button.setAttribute('aria-pressed', pressed ? 'true' : 'false');
     button.addEventListener('click', onPress);
     return button;
@@ -78,7 +79,7 @@
     box.replaceChildren();
     (state.statements || []).forEach((text, i) => {
       const pressed = Boolean(state.you) && state.you.guess === i;
-      box.append(choiceButton(`${LETTERS[i]}: ${text}`, pressed, () => send('voteBluff', { index: i })));
+      box.append(choiceButton(text, pressed, () => send('voteBluff', { index: i }), LETTERS[i]));
     });
   }
 
@@ -140,6 +141,8 @@
       if (now.phase === 'vote') sound.play('round');
       if (now.phase === 'reveal') sound.play(you.result === 'correct' ? 'correct' : 'wrong');
       if (now.phase === 'ended') sound.play('win');
+      if (now.phase === 'reveal' && you.result === 'correct' && window.Fx) window.Fx.burst(45);
+      if (now.phase === 'ended' && state.winner === you.name && window.Fx) window.Fx.burst(120);
     } else if (
       (now.topicVote !== null && now.topicVote !== before.topicVote) ||
       (now.guess !== null && now.guess !== before.guess)

@@ -8,6 +8,7 @@
 </head>
 <body class="host">
   <header class="top">
+    <span class="logo-mark" aria-hidden="true">?</span>
     <h1>Bluff or Truth</h1>
     <p id="status" class="status" aria-live="polite"></p>
     <button id="mute" class="ghost" aria-pressed="false">Sound: on</button>
@@ -72,7 +73,17 @@
     </aside>
   </main>
 
+  <dialog id="confirmEnd" class="confirm" aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle">End this game?</h2>
+    <p class="hint">Scores reset and everyone returns to the lobby.</p>
+    <div class="confirm-actions">
+      <button id="confirmCancel" class="ghost" type="button">Keep playing</button>
+      <button id="confirmOk" class="primary" type="button">End game</button>
+    </div>
+  </dialog>
+
   <script src="sound.js"></script>
+  <script src="fx.js"></script>
   <script src="host.js"></script>
 </body>
 </html>
