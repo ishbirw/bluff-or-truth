@@ -5,6 +5,7 @@
   const SECTIONS = ['lobby', 'topics', 'generating', 'vote', 'reveal', 'ended'];
   const $ = (id) => document.getElementById(id);
   let socket = null;
+  const pointButtons = document.querySelectorAll('[data-points]');
 
   // Errors and connection trouble. With no duration the message stays until cleared.
   let bannerTimer = null;
@@ -30,9 +31,9 @@
     });
   }
 
-  function send(type) {
+  function send(type, extra) {
     if (socket && socket.readyState === WebSocket.OPEN) {
-      socket.send(JSON.stringify({ type }));
+      socket.send(JSON.stringify({ type, ...extra }));
     }
   }
 
@@ -155,6 +156,9 @@
         ? `${connected} of ${state.minPlayers} phones needed to start.`
         : `${connected} phones connected. Ready when you are.`;
     $('start').disabled = !state.canStart;
+    for (const button of pointButtons) {
+      button.setAttribute('aria-pressed', String(Number(button.dataset.points) === state.winScore));
+    }
   }
 
   function renderTopics(state) {
@@ -256,6 +260,9 @@
   syncMute();
 
   $('start').addEventListener('click', () => send('start'));
+  for (const button of pointButtons) {
+    button.addEventListener('click', () => send('setWinScore', { points: Number(button.dataset.points) }));
+  }
   $('closeTopics').addEventListener('click', () => send('closeTopics'));
   $('closeVote').addEventListener('click', () => send('closeVote'));
   $('next').addEventListener('click', () => send('next'));

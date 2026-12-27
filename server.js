@@ -190,6 +190,8 @@ function autoAdvance() {
 
 function handleHostMessage(msg) {
   switch (msg.type) {
+    case 'setWinScore':
+      return game.setWinScore(msg.points);
     case 'start': {
       const result = game.start();
       if (result.ok) {

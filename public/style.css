@@ -474,6 +474,12 @@ body.play section h3, .host section h3 {
   }
 }
 
+/* ----- points to win ----- */
+
+.points { display: flex; align-items: center; flex-wrap: wrap; gap: 0.7rem; margin: 0 0 1.1rem; font-weight: 700; }
+.points button { min-width: 3.4rem; }
+.points button[aria-pressed="true"] { background: var(--accent); color: var(--shadow); font-weight: 900; }
+
 /* ----- moving between screens ----- */
 
 /* Animations restart whenever a hidden screen is shown again. They use

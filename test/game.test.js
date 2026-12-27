@@ -208,6 +208,18 @@ test('vote counts per statement are not sent to any screen', () => {
   assert.equal(game.viewFor({ role: 'host' }).guessCounts, undefined);
 });
 
+test('the host can choose the points to win, in the lobby only', () => {
+  const { game } = gameWithPlayers(3);
+  assert.equal(game.setWinScore(0).ok, false);
+  assert.equal(game.setWinScore(2.5).ok, false);
+  assert.equal(game.setWinScore(21).ok, false);
+  assert.equal(game.setWinScore(7).ok, true);
+  game.start();
+  assert.equal(game.setWinScore(3).ok, false);
+  game.restart();
+  assert.equal(game.viewFor({ role: 'host' }).winScore, 7);
+});
+
 test('skipping a round scores nothing and opens a new one', () => {
   const { game, tokens } = gameWithPlayers(3);
   startRoundToVote(game, tokens);
