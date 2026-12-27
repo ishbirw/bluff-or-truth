@@ -1,0 +1,17 @@
+{
+  "name": "bluff-or-truth",
+  "version": "0.1.0",
+  "description": "Local party game: Claude writes three facts, one is a bluff. Players vote on phones; the host screen shows the round.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/game.test.js test/ai.test.js test/server.test.js"
+  },
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.23.4"
+  }
+}

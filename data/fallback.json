@@ -1,0 +1,76 @@
+{
+  "sets": [
+    {
+      "topic": "Octopuses",
+      "statements": [
+        { "text": "An octopus has three hearts.", "is_true": true },
+        { "text": "Octopus blood is blue because it uses a copper-based protein to carry oxygen.", "is_true": true },
+        { "text": "Octopuses have bones in their arms.", "is_true": false }
+      ],
+      "explanation": "Octopuses have no bones at all. Their arms are muscular, which is why they can squeeze through small gaps."
+    },
+    {
+      "topic": "The Moon",
+      "statements": [
+        { "text": "The Moon is slowly moving away from Earth.", "is_true": true },
+        { "text": "The Moon has almost no atmosphere.", "is_true": true },
+        { "text": "The Moon has a global magnetic field stronger than Earth's.", "is_true": false }
+      ],
+      "explanation": "The Moon has no global magnetic field today. Earth's field is much stronger."
+    },
+    {
+      "topic": "Honey",
+      "statements": [
+        { "text": "Honeybees tell their hive where to find flowers by dancing.", "is_true": true },
+        { "text": "Archaeologists have found honey in ancient Egyptian tombs that was still edible.", "is_true": true },
+        { "text": "Honey is made from bee saliva, with no nectar involved.", "is_true": false }
+      ],
+      "explanation": "Bees make honey from nectar. They process it, add enzymes and store it in the comb."
+    },
+    {
+      "topic": "Deserts",
+      "statements": [
+        { "text": "Russia spans eleven time zones.", "is_true": true },
+        { "text": "Mount Everest's summit is the highest point on Earth above sea level.", "is_true": true },
+        { "text": "The Sahara is the largest desert in the world.", "is_true": false }
+      ],
+      "explanation": "Antarctica is the largest desert overall. The Sahara is only the largest hot desert."
+    },
+    {
+      "topic": "Fruit",
+      "statements": [
+        { "text": "Bananas are botanically classified as berries.", "is_true": true },
+        { "text": "Almonds are the seeds of a fruit related to peaches.", "is_true": true },
+        { "text": "Strawberries are botanically classified as berries.", "is_true": false }
+      ],
+      "explanation": "Strawberries are not true berries. Their seeds sit on the outside, so they count as aggregate fruits."
+    },
+    {
+      "topic": "The Olympics",
+      "statements": [
+        { "text": "The first modern Olympic Games were held in Athens in 1896.", "is_true": true },
+        { "text": "The Olympic rings were designed in 1913.", "is_true": true },
+        { "text": "The Olympic rings were designed in 1936 by the Berlin organizing committee.", "is_true": false }
+      ],
+      "explanation": "Pierre de Coubertin designed the Olympic rings in 1913, long before the 1936 Berlin Games."
+    },
+    {
+      "topic": "Animal sleep",
+      "statements": [
+        { "text": "Dolphins can sleep with one half of their brain at a time.", "is_true": true },
+        { "text": "Sea otters sometimes hold hands while they sleep so they don't drift apart.", "is_true": true },
+        { "text": "Goldfish can only remember things for about three seconds.", "is_true": false }
+      ],
+      "explanation": "Goldfish can remember things for months. Dolphins and sea otters really do sleep in these unusual ways."
+    },
+    {
+      "topic": "Lightning",
+      "statements": [
+        { "text": "A lightning bolt can be hotter than the surface of the Sun.", "is_true": true },
+        { "text": "Lightning strikes the Empire State Building many times a year.", "is_true": true },
+        { "text": "Lightning never strikes the same place twice.", "is_true": false }
+      ],
+      "explanation": "Tall structures get hit again and again. The Empire State Building is struck many times a year."
+    }
+  ]
+}

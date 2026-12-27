@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluff or Truth · Host</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="host">
+  <header class="top">
+    <h1>Bluff or Truth</h1>
+    <p id="status" class="status" aria-live="polite"></p>
+    <button id="endGame" class="ghost" hidden>End game</button>
+  </header>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <main class="host-main">
+    <section id="lobby" class="panel" hidden>
+      <div class="join">
+        <img id="qr" alt="QR code to join the game on a phone">
+        <div>
+          <p class="big">Scan to join</p>
+          <p>Or open <strong id="joinUrl"></strong> on a phone on the same Wi-Fi.</p>
+        </div>
+      </div>
+      <p id="lobbyText" class="hint"></p>
+      <button id="start" class="primary big-btn">Start game</button>
+    </section>
+
+    <section id="topics" class="panel" hidden>
+      <h2>Vote for a topic</h2>
+      <p id="topicsHint" class="hint" aria-live="polite"></p>
+      <div id="topicGrid" class="grid"></div>
+      <button id="closeTopics" class="primary">Lock topic vote</button>
+    </section>
+
+    <section id="generating" class="panel" hidden>
+      <h2 id="genTitle" aria-live="polite">Writing statements…</h2>
+      <p class="hint">Claude is writing three facts. Two are true, one is a bluff.</p>
+    </section>
+
+    <section id="vote" class="panel" hidden>
+      <h2>Which one is the bluff?</h2>
+      <p class="hint">Topic: <strong id="voteTopic"></strong></p>
+      <ol id="statements" class="statements"></ol>
+      <button id="closeVote" class="primary">Reveal the bluff</button>
+    </section>
+
+    <section id="reveal" class="panel" hidden>
+      <h2>The bluff was…</h2>
+      <ol id="revealStatements" class="statements"></ol>
+      <p id="explanation" class="explain"></p>
+      <ul id="breakdown" class="breakdown"></ul>
+      <button id="next" class="primary">Next round</button>
+    </section>
+
+    <section id="ended" class="panel" hidden>
+      <h2 id="winnerText" aria-live="polite"></h2>
+      <button id="again" class="primary">Back to lobby</button>
+    </section>
+
+    <aside class="scores panel">
+      <h2>Scores</h2>
+      <p id="roundInfo" class="hint"></p>
+      <ul id="scores"></ul>
+      <button id="skip" class="ghost" hidden>Skip this round</button>
+    </aside>
+  </main>
+
+  <script src="host.js"></script>
+</body>
+</html>

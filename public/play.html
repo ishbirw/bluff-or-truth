@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluff or Truth · Phone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="play">
+  <header class="top">
+    <h1>Bluff or Truth</h1>
+    <p id="me" class="status" aria-live="polite"></p>
+  </header>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <form id="nameForm" class="name-form">
+    <label for="nameInput">Your name</label>
+    <div class="row">
+      <input id="nameInput" maxlength="16" autocomplete="off" placeholder="Your name">
+      <button type="submit" class="ghost">Save</button>
+    </div>
+  </form>
+
+  <main>
+    <section id="lobby" hidden>
+      <p class="big">You're in.</p>
+      <p>Waiting for the host to start the game.</p>
+    </section>
+
+    <section id="topics" hidden>
+      <p class="big">Pick a topic</p>
+      <p class="hint" id="topicsHint"></p>
+      <div id="topicButtons" class="stack"></div>
+    </section>
+
+    <section id="generating" hidden>
+      <p class="big">Writing statements…</p>
+    </section>
+
+    <section id="vote" hidden>
+      <p class="big">Which one is the bluff?</p>
+      <p class="hint">Tap one. You can change it until the host reveals.</p>
+      <div id="voteButtons" class="stack"></div>
+    </section>
+
+    <section id="reveal" hidden>
+      <p id="result" class="big" aria-live="assertive"></p>
+      <p id="revealText"></p>
+      <p id="explanation" class="explain"></p>
+    </section>
+
+    <section id="ended" hidden>
+      <p id="winner" class="big" aria-live="polite"></p>
+    </section>
+
+    <section id="notInGame" hidden>
+      <p class="big">This game has already started.</p>
+      <p>Ask the host to end it, then join the next one.</p>
+    </section>
+  </main>
+
+  <script src="play.js"></script>
+</body>
+</html>
