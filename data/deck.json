@@ -1,0 +1,3904 @@
+{
+  "topics": [
+    {
+      "topic": "Octopuses",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "An octopus has three hearts.",
+              "is_true": true
+            },
+            {
+              "text": "Octopus blood is blue because it uses a copper-based protein to carry oxygen.",
+              "is_true": true
+            },
+            {
+              "text": "Octopuses have bones in their arms.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Octopuses have no bones at all. Their arms are muscular, which is why they can squeeze through small gaps."
+        },
+        {
+          "statements": [
+            {
+              "text": "Octopuses can change colour in a fraction of a second.",
+              "is_true": true
+            },
+            {
+              "text": "Most octopus species live for only one to two years.",
+              "is_true": true
+            },
+            {
+              "text": "Octopuses have a skeleton made of cartilage.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Octopuses have no skeleton at all."
+        }
+      ]
+    },
+    {
+      "topic": "The Moon",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Moon is slowly moving away from Earth.",
+              "is_true": true
+            },
+            {
+              "text": "The Moon has almost no atmosphere.",
+              "is_true": true
+            },
+            {
+              "text": "The Moon has a global magnetic field stronger than Earth's.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Moon has no global magnetic field today. Earth's field is much stronger."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Moon always shows the same face to Earth.",
+              "is_true": true
+            },
+            {
+              "text": "The Moon's gravity is the main cause of Earth's ocean tides.",
+              "is_true": true
+            },
+            {
+              "text": "The Moon produces its own light.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Moonlight is sunlight reflected off the Moon's surface."
+        }
+      ]
+    },
+    {
+      "topic": "Honey",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Honeybees tell their hive where to find flowers by dancing.",
+              "is_true": true
+            },
+            {
+              "text": "Edible honey has been found in ancient Egyptian tombs.",
+              "is_true": true
+            },
+            {
+              "text": "Honey is made from bee saliva, with no nectar involved.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Bees make honey from nectar. They process it and store it in the comb."
+        },
+        {
+          "statements": [
+            {
+              "text": "Honey draws moisture from the air, which is why it is hygroscopic.",
+              "is_true": true
+            },
+            {
+              "text": "Honey from some plants, such as rhododendrons, can taste bitter.",
+              "is_true": true
+            },
+            {
+              "text": "Honey must be refrigerated or it goes bad within a week.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Honey keeps for years at room temperature because it has little water and is acidic."
+        }
+      ]
+    },
+    {
+      "topic": "Deserts",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Russia spans eleven time zones.",
+              "is_true": true
+            },
+            {
+              "text": "Mount Everest's summit is the highest point on Earth above sea level.",
+              "is_true": true
+            },
+            {
+              "text": "The Sahara is the largest desert in the world.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Antarctica is the largest desert overall. The Sahara is only the largest hot desert."
+        },
+        {
+          "statements": [
+            {
+              "text": "Some deserts, such as the Gobi, get snow in winter.",
+              "is_true": true
+            },
+            {
+              "text": "Many of the world's deserts are rocky or gravel rather than sandy.",
+              "is_true": true
+            },
+            {
+              "text": "The Atacama is the wettest place on Earth.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Atacama is among the driest places on Earth. Parts have had almost no rain on record."
+        }
+      ]
+    },
+    {
+      "topic": "Fruit",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Bananas are botanically classified as berries.",
+              "is_true": true
+            },
+            {
+              "text": "Almonds are the seeds of a fruit related to peaches.",
+              "is_true": true
+            },
+            {
+              "text": "Strawberries are botanically classified as berries.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Strawberries are not true berries. Their seeds sit on the outside, so they count as aggregate fruits."
+        },
+        {
+          "statements": [
+            {
+              "text": "A pineapple is a fused cluster of many small fruits.",
+              "is_true": true
+            },
+            {
+              "text": "Watermelons are botanically berries.",
+              "is_true": true
+            },
+            {
+              "text": "Tomatoes are botanically vegetables.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Tomatoes are botanically berries, like watermelons."
+        }
+      ]
+    },
+    {
+      "topic": "The Olympics",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The first modern Olympic Games were held in Athens in 1896.",
+              "is_true": true
+            },
+            {
+              "text": "The Olympic rings were designed in 1913.",
+              "is_true": true
+            },
+            {
+              "text": "The Olympic rings were designed in 1936 by the Berlin organizing committee.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Pierre de Coubertin designed the Olympic rings in 1913, long before the 1936 Berlin Games."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Olympic flame is lit in Olympia, Greece.",
+              "is_true": true
+            },
+            {
+              "text": "The Summer Olympics are held every four years.",
+              "is_true": true
+            },
+            {
+              "text": "The Olympic motto is Gold, Silver, Bronze.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The motto is Citius, Altius, Fortius: Faster, Higher, Stronger."
+        }
+      ]
+    },
+    {
+      "topic": "Animal sleep",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Dolphins can sleep with one half of their brain at a time.",
+              "is_true": true
+            },
+            {
+              "text": "Sea otters sometimes hold hands while they sleep so they don't drift apart.",
+              "is_true": true
+            },
+            {
+              "text": "Goldfish can only remember things for about three seconds.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Goldfish can remember things for months. Dolphins and sea otters really do sleep in these unusual ways."
+        },
+        {
+          "statements": [
+            {
+              "text": "Cows can sleep standing up.",
+              "is_true": true
+            },
+            {
+              "text": "Bats can spend up to 20 hours a day resting.",
+              "is_true": true
+            },
+            {
+              "text": "Horses never lie down to sleep.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Horses lie down to reach deep sleep, though they can also doze standing up."
+        }
+      ]
+    },
+    {
+      "topic": "Lightning",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A lightning bolt can be hotter than the surface of the Sun.",
+              "is_true": true
+            },
+            {
+              "text": "Lightning strikes the Empire State Building many times a year.",
+              "is_true": true
+            },
+            {
+              "text": "Lightning never strikes the same place twice.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Tall structures get hit again and again. The Empire State Building is struck many times a year."
+        },
+        {
+          "statements": [
+            {
+              "text": "Lightning can heat the air to about five times the Sun's surface temperature.",
+              "is_true": true
+            },
+            {
+              "text": "A flash of lightning can be seen from many kilometres away at night.",
+              "is_true": true
+            },
+            {
+              "text": "Lightning can only strike during the summer.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Lightning happens in any season, whenever thunderstorms form."
+        }
+      ]
+    },
+    {
+      "topic": "Penguins",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Emperor penguins can dive deeper than 500 metres.",
+              "is_true": true
+            },
+            {
+              "text": "Penguins cannot fly.",
+              "is_true": true
+            },
+            {
+              "text": "Penguins are native to the Arctic.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Penguins live in the Southern Hemisphere. None are native to the Arctic."
+        },
+        {
+          "statements": [
+            {
+              "text": "Penguins can drink seawater and remove the salt through a gland above their eyes.",
+              "is_true": true
+            },
+            {
+              "text": "King penguins are the second-largest penguin species.",
+              "is_true": true
+            },
+            {
+              "text": "Penguins have a coat of fur under their feathers.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Penguins have dense feathers and a layer of fat. They do not have fur."
+        }
+      ]
+    },
+    {
+      "topic": "Cats",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Cats cannot taste sweetness.",
+              "is_true": true
+            },
+            {
+              "text": "A group of cats is called a clowder.",
+              "is_true": true
+            },
+            {
+              "text": "A cat's purr always means it is happy.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Cats also purr when they are hurt or stressed, so a purr does not always mean happiness."
+        },
+        {
+          "statements": [
+            {
+              "text": "A cat's nose print is unique, like a human fingerprint.",
+              "is_true": true
+            },
+            {
+              "text": "Cats have a flexible collarbone that lets them squeeze through small gaps.",
+              "is_true": true
+            },
+            {
+              "text": "Cats have no whiskers on their legs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Cats have whiskers on their wrists too, which help them sense nearby objects."
+        }
+      ]
+    },
+    {
+      "topic": "Coffee",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Coffee beans are the seeds of a red, cherry-like fruit.",
+              "is_true": true
+            },
+            {
+              "text": "Decaf is made by removing most of the caffeine from the green beans.",
+              "is_true": true
+            },
+            {
+              "text": "Coffee was first brewed in Italy in the 1200s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Coffee drinking began in Yemen and Ethiopia. Coffeehouses reached Italy in the 1600s."
+        },
+        {
+          "statements": [
+            {
+              "text": "Arabica and robusta are the two main coffee species grown commercially.",
+              "is_true": true
+            },
+            {
+              "text": "Espresso is a way of brewing coffee, not a type of bean.",
+              "is_true": true
+            },
+            {
+              "text": "Robusta beans contain less caffeine than arabica.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Robusta usually has about twice the caffeine of arabica."
+        }
+      ]
+    },
+    {
+      "topic": "Chocolate",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Cocoa beans grow inside pods on the cacao tree.",
+              "is_true": true
+            },
+            {
+              "text": "Theobromine in chocolate can be toxic to dogs.",
+              "is_true": true
+            },
+            {
+              "text": "White chocolate contains cocoa solids.",
+              "is_true": false
+            }
+          ],
+          "explanation": "White chocolate has cocoa butter but no cocoa solids, which is why it is not brown."
+        },
+        {
+          "statements": [
+            {
+              "text": "Dark chocolate usually contains more cocoa solids than milk chocolate.",
+              "is_true": true
+            },
+            {
+              "text": "The Maya and Aztecs drank chocolate as a beverage.",
+              "is_true": true
+            },
+            {
+              "text": "Most cocoa is grown in Canada.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Most cocoa comes from West Africa, with some from Latin America and Asia."
+        }
+      ]
+    },
+    {
+      "topic": "Chess",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The knight is the only chess piece that can jump over others.",
+              "is_true": true
+            },
+            {
+              "text": "There are more possible chess games than atoms in the observable universe.",
+              "is_true": true
+            },
+            {
+              "text": "The queen has always been the most powerful piece in chess.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Early queens moved only one square diagonally. She became the strongest piece in the 1400s and 1500s."
+        },
+        {
+          "statements": [
+            {
+              "text": "Chess is believed to have originated in India around the 6th century.",
+              "is_true": true
+            },
+            {
+              "text": "Bobby Fischer became world champion in 1972.",
+              "is_true": true
+            },
+            {
+              "text": "The chessboard has 72 squares.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The board has 64 squares, eight by eight."
+        }
+      ]
+    },
+    {
+      "topic": "Pizza",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Hawaiian pizza was invented in Canada.",
+              "is_true": true
+            },
+            {
+              "text": "Pizza Hut opened its first restaurant in Wichita, Kansas.",
+              "is_true": true
+            },
+            {
+              "text": "Hawaiian pizza was invented in Hawaii.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Sam Panopoulos created it in Chatham, Ontario, in 1962."
+        },
+        {
+          "statements": [
+            {
+              "text": "The word pizza appears in writing from Italy in the 10th century.",
+              "is_true": true
+            },
+            {
+              "text": "Neapolitan pizza is a protected product with strict rules.",
+              "is_true": true
+            },
+            {
+              "text": "Pizza was first invented in the United States in the 1900s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Flatbreads with toppings date back centuries in Italy. New York popularized pizza in America."
+        }
+      ]
+    },
+    {
+      "topic": "The human skeleton",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "An adult human has about 206 bones.",
+              "is_true": true
+            },
+            {
+              "text": "Babies are born with more bones than adults have.",
+              "is_true": true
+            },
+            {
+              "text": "Adult humans have more bones than babies.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Many bones fuse as children grow. Babies have roughly 270 to 300 bones and adults have 206."
+        },
+        {
+          "statements": [
+            {
+              "text": "The femur is the longest and largest bone in the body.",
+              "is_true": true
+            },
+            {
+              "text": "The stapes in the ear is one of the smallest bones in the body.",
+              "is_true": true
+            },
+            {
+              "text": "The kneecap is the largest bone in the body.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The femur, or thigh bone, is the longest and largest bone."
+        }
+      ]
+    },
+    {
+      "topic": "Teeth",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Enamel is the hardest substance in the human body.",
+              "is_true": true
+            },
+            {
+              "text": "Sharks lose and replace their teeth throughout their lives.",
+              "is_true": true
+            },
+            {
+              "text": "Adult humans have 36 teeth.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Most adults have 32 teeth, or 28 if the wisdom teeth are missing."
+        },
+        {
+          "statements": [
+            {
+              "text": "Tooth enamel is made mostly of a mineral called hydroxyapatite.",
+              "is_true": true
+            },
+            {
+              "text": "Baby teeth usually start to fall out around age six.",
+              "is_true": true
+            },
+            {
+              "text": "Humans grow a third set of teeth after childhood.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Humans have two sets of teeth: baby teeth and adult teeth."
+        }
+      ]
+    },
+    {
+      "topic": "The heart",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A human heart beats about 100,000 times a day.",
+              "is_true": true
+            },
+            {
+              "text": "A heart is roughly the size of a fist.",
+              "is_true": true
+            },
+            {
+              "text": "Your heart stops for a moment between each beat.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The heart does not stop. It contracts and relaxes in a continuous cycle."
+        },
+        {
+          "statements": [
+            {
+              "text": "The human heart has four chambers.",
+              "is_true": true
+            },
+            {
+              "text": "Valves in the heart keep blood flowing in one direction.",
+              "is_true": true
+            },
+            {
+              "text": "The left side of the heart pumps blood to the lungs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The right side pumps blood to the lungs. The left side pumps blood to the rest of the body."
+        }
+      ]
+    },
+    {
+      "topic": "The brain",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The brain itself has no pain receptors.",
+              "is_true": true
+            },
+            {
+              "text": "The brain uses about 20 percent of the body's oxygen.",
+              "is_true": true
+            },
+            {
+              "text": "We use only about 10 percent of our brains.",
+              "is_true": false
+            }
+          ],
+          "explanation": "That is a myth. Brain scans show activity across nearly all of the brain over a day."
+        },
+        {
+          "statements": [
+            {
+              "text": "The brain makes up about 2 percent of body weight.",
+              "is_true": true
+            },
+            {
+              "text": "Neurons communicate using both electrical and chemical signals.",
+              "is_true": true
+            },
+            {
+              "text": "Humans have more neurons than there are stars in the Milky Way.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Milky Way has an estimated 100 to 400 billion stars. The human brain has about 86 billion neurons."
+        }
+      ]
+    },
+    {
+      "topic": "Sleep",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Adults generally need about 7 to 9 hours of sleep.",
+              "is_true": true
+            },
+            {
+              "text": "Most vivid dreaming happens during REM sleep.",
+              "is_true": true
+            },
+            {
+              "text": "Sleepwalking happens mainly during REM sleep, when dreams occur.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Sleepwalking happens in deep non-REM sleep, usually early in the night."
+        },
+        {
+          "statements": [
+            {
+              "text": "Stress can make it harder to fall asleep.",
+              "is_true": true
+            },
+            {
+              "text": "Caffeine can stay in the body for several hours.",
+              "is_true": true
+            },
+            {
+              "text": "Alcohol improves the quality of your sleep.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Alcohol may make you drowsy, but it disrupts deep sleep and REM sleep."
+        }
+      ]
+    },
+    {
+      "topic": "Eyes",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The cornea has no blood supply of its own.",
+              "is_true": true
+            },
+            {
+              "text": "Blinking spreads tears and keeps the eye's surface moist.",
+              "is_true": true
+            },
+            {
+              "text": "Newborn babies' eyes are already full adult size.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A baby's eyeballs are only about two-thirds of adult size at birth, and they keep growing."
+        },
+        {
+          "statements": [
+            {
+              "text": "The retina contains rods and cones.",
+              "is_true": true
+            },
+            {
+              "text": "Each eye has a blind spot where the optic nerve leaves.",
+              "is_true": true
+            },
+            {
+              "text": "Humans can see infrared light with the naked eye.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Human eyes detect visible light only, roughly 400 to 700 nanometres."
+        }
+      ]
+    },
+    {
+      "topic": "The Amazon River",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Much of the Amazon rainforest lies in Brazil.",
+              "is_true": true
+            },
+            {
+              "text": "The Amazon River carries more water than any other river.",
+              "is_true": true
+            },
+            {
+              "text": "The Amazon River flows into the Pacific Ocean.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Amazon flows east into the Atlantic Ocean."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Amazon basin covers parts of nine countries.",
+              "is_true": true
+            },
+            {
+              "text": "The Amazon is home to pink river dolphins.",
+              "is_true": true
+            },
+            {
+              "text": "The Amazon is the driest river in South America.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Amazon discharges more water than any other river on Earth."
+        }
+      ]
+    },
+    {
+      "topic": "The Nile",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Nile flows northward.",
+              "is_true": true
+            },
+            {
+              "text": "The Nile flows through Egypt.",
+              "is_true": true
+            },
+            {
+              "text": "The Nile flows into the Indian Ocean.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Nile empties into the Mediterranean Sea."
+        },
+        {
+          "statements": [
+            {
+              "text": "The White Nile and the Blue Nile are the Nile's two main tributaries.",
+              "is_true": true
+            },
+            {
+              "text": "Ancient Egyptian farming depended on the Nile's annual floods.",
+              "is_true": true
+            },
+            {
+              "text": "The Nile flows entirely through Libya.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Nile flows through countries such as Uganda, Sudan and Egypt, not Libya."
+        }
+      ]
+    },
+    {
+      "topic": "Canada",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Canada has the longest coastline of any country.",
+              "is_true": true
+            },
+            {
+              "text": "Canada has two official languages, English and French.",
+              "is_true": true
+            },
+            {
+              "text": "Canada's capital city is Toronto.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The capital is Ottawa. Toronto is the largest city."
+        },
+        {
+          "statements": [
+            {
+              "text": "The beaver is Canada's national animal.",
+              "is_true": true
+            },
+            {
+              "text": "Canada has more than two million lakes.",
+              "is_true": true
+            },
+            {
+              "text": "The moose is Canada's national animal.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The beaver is the national animal. The moose is a common symbol but not the official one."
+        }
+      ]
+    },
+    {
+      "topic": "Australia",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Australia is both a country and a continent.",
+              "is_true": true
+            },
+            {
+              "text": "Australia has no native horses.",
+              "is_true": true
+            },
+            {
+              "text": "Australia's capital is Sydney.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The capital is Canberra. Sydney is the largest city."
+        },
+        {
+          "statements": [
+            {
+              "text": "Australia has more than 10,000 beaches.",
+              "is_true": true
+            },
+            {
+              "text": "The Great Barrier Reef can be seen from space.",
+              "is_true": true
+            },
+            {
+              "text": "Australia has more people than Canada, the UK and New Zealand combined.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Canada and the UK alone have far more people than Australia's population of about 27 million."
+        }
+      ]
+    },
+    {
+      "topic": "Japan",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Japan has more than 6,800 islands.",
+              "is_true": true
+            },
+            {
+              "text": "Tokyo used to be called Edo.",
+              "is_true": true
+            },
+            {
+              "text": "Japan's national bird is the crane.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Japan's national bird is the green pheasant. The red-crowned crane is a symbol, not the official bird."
+        },
+        {
+          "statements": [
+            {
+              "text": "Japan's emperor is a constitutional symbol, not a ruler with political power.",
+              "is_true": true
+            },
+            {
+              "text": "Japan has a population of about 125 million people.",
+              "is_true": true
+            },
+            {
+              "text": "Japan has a bigger population than the United States.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The United States has about 335 million people, far more than Japan."
+        }
+      ]
+    },
+    {
+      "topic": "Antarctica",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Antarctica is the coldest continent.",
+              "is_true": true
+            },
+            {
+              "text": "Antarctica has no native human population.",
+              "is_true": true
+            },
+            {
+              "text": "Antarctica has a native population of several thousand people.",
+              "is_true": false
+            }
+          ],
+          "explanation": "No people are native to Antarctica. Scientists stay there for research, but only temporarily."
+        },
+        {
+          "statements": [
+            {
+              "text": "Antarctica's ice sheet is about two kilometres thick on average.",
+              "is_true": true
+            },
+            {
+              "text": "Antarctica is technically a desert because it receives very little precipitation.",
+              "is_true": true
+            },
+            {
+              "text": "Antarctica is the only continent with active volcanoes.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mount Erebus is an active volcano in Antarctica. Other continents have active volcanoes too."
+        }
+      ]
+    },
+    {
+      "topic": "Greenland",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Greenland is the largest island that is not a continent.",
+              "is_true": true
+            },
+            {
+              "text": "About 80 percent of Greenland is covered by ice.",
+              "is_true": true
+            },
+            {
+              "text": "Greenland belongs to Norway.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Greenland is a self-governing territory of Denmark."
+        },
+        {
+          "statements": [
+            {
+              "text": "Greenland's capital city is Nuuk.",
+              "is_true": true
+            },
+            {
+              "text": "Greenland has a population of roughly 56,000 people.",
+              "is_true": true
+            },
+            {
+              "text": "Greenland is part of Canada.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Greenland is part of the Kingdom of Denmark."
+        }
+      ]
+    },
+    {
+      "topic": "Switzerland",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Switzerland has no coastline.",
+              "is_true": true
+            },
+            {
+              "text": "Switzerland has four national languages.",
+              "is_true": true
+            },
+            {
+              "text": "Switzerland is a member of the European Union.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Switzerland is not an EU member, though it takes part in many EU agreements."
+        },
+        {
+          "statements": [
+            {
+              "text": "Switzerland is known for a policy of neutrality.",
+              "is_true": true
+            },
+            {
+              "text": "Geneva is home to a major United Nations office.",
+              "is_true": true
+            },
+            {
+              "text": "Switzerland has the largest population in Europe.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Germany and Russia have far larger populations than Switzerland."
+        }
+      ]
+    },
+    {
+      "topic": "The Great Wall of China",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Great Wall is not visible to the naked eye from the Moon.",
+              "is_true": true
+            },
+            {
+              "text": "Most of the wall still standing dates from the Ming dynasty.",
+              "is_true": true
+            },
+            {
+              "text": "The Great Wall was completed in a single decade.",
+              "is_true": false
+            }
+          ],
+          "explanation": "It was built and rebuilt over many centuries."
+        },
+        {
+          "statements": [
+            {
+              "text": "Including all branches, the Great Wall is more than 21,000 kilometres long.",
+              "is_true": true
+            },
+            {
+              "text": "Some sections of the wall are built of rammed earth.",
+              "is_true": true
+            },
+            {
+              "text": "The Great Wall was built mainly to keep out sea pirates.",
+              "is_true": false
+            }
+          ],
+          "explanation": "It was built mainly to defend against nomadic groups from the north."
+        }
+      ]
+    },
+    {
+      "topic": "Ancient Egypt",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Great Pyramid was the tallest human-made structure for thousands of years.",
+              "is_true": true
+            },
+            {
+              "text": "Ancient Egyptians wrote with hieroglyphs.",
+              "is_true": true
+            },
+            {
+              "text": "Ancient Egyptians built the pyramids with iron tools.",
+              "is_true": false
+            }
+          ],
+          "explanation": "They used copper, bronze and stone tools. Iron was rare at the time."
+        },
+        {
+          "statements": [
+            {
+              "text": "Cleopatra VII was of Macedonian Greek descent, not ethnically Egyptian.",
+              "is_true": true
+            },
+            {
+              "text": "Ancient Egyptians enjoyed board games.",
+              "is_true": true
+            },
+            {
+              "text": "Ancient Egyptians built the pyramids with steam-powered cranes.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The pyramids were built with ramps, sledges and levers, thousands of years before steam power."
+        }
+      ]
+    },
+    {
+      "topic": "Ancient Rome",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Colosseum could hold tens of thousands of spectators.",
+              "is_true": true
+            },
+            {
+              "text": "Latin is the ancestor of French, Spanish and Italian.",
+              "is_true": true
+            },
+            {
+              "text": "Julius Caesar was the first Roman emperor.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Augustus was the first emperor. Caesar was a dictator but never emperor."
+        },
+        {
+          "statements": [
+            {
+              "text": "Romans built aqueducts that carried water into their cities.",
+              "is_true": true
+            },
+            {
+              "text": "Roman numerals have no symbol for zero.",
+              "is_true": true
+            },
+            {
+              "text": "Roman armies fought mostly on horseback.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Roman armies were mostly infantry. Cavalry played a supporting role."
+        }
+      ]
+    },
+    {
+      "topic": "The Vikings",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Vikings reached North America about 1,000 years ago.",
+              "is_true": true
+            },
+            {
+              "text": "Viking traders reached as far as the Middle East.",
+              "is_true": true
+            },
+            {
+              "text": "Viking warriors wore helmets with horns.",
+              "is_true": false
+            }
+          ],
+          "explanation": "No Viking helmet with horns has been found. The horned look was popularized in the 1800s."
+        },
+        {
+          "statements": [
+            {
+              "text": "Vikings settled Iceland in the late 800s.",
+              "is_true": true
+            },
+            {
+              "text": "Viking longships had shallow hulls that could sail up rivers.",
+              "is_true": true
+            },
+            {
+              "text": "Vikings never traded, only raided.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Vikings were skilled traders as well as raiders."
+        }
+      ]
+    },
+    {
+      "topic": "The printing press",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Johannes Gutenberg brought movable-type printing to Europe around 1450.",
+              "is_true": true
+            },
+            {
+              "text": "The Gutenberg Bible was among the first major books printed with movable type.",
+              "is_true": true
+            },
+            {
+              "text": "Movable-type printing was invented in Europe in the 1100s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Movable type was used in China around 1040 and in Korea by 1377, long before Gutenberg."
+        },
+        {
+          "statements": [
+            {
+              "text": "Gutenberg's press was adapted from existing screw presses used for wine and olive oil.",
+              "is_true": true
+            },
+            {
+              "text": "Early printed books from the 1400s are called incunabula.",
+              "is_true": true
+            },
+            {
+              "text": "Printing only made books cheaper for the wealthy.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Printing made books cheaper and more common for ordinary readers as well."
+        }
+      ]
+    },
+    {
+      "topic": "The Sun",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Sunlight takes about eight minutes to reach Earth.",
+              "is_true": true
+            },
+            {
+              "text": "The Sun is mostly hydrogen.",
+              "is_true": true
+            },
+            {
+              "text": "The Sun is made mostly of oxygen.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Hydrogen makes up about three-quarters of the Sun's mass. Most of the rest is helium."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Sun's core is about 15 million degrees Celsius.",
+              "is_true": true
+            },
+            {
+              "text": "The Sun is about 109 times wider than Earth.",
+              "is_true": true
+            },
+            {
+              "text": "The Sun will burn out within the next decade.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Sun is middle-aged and will keep shining for billions of years."
+        }
+      ]
+    },
+    {
+      "topic": "Mars",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Mars has the largest volcano in the solar system.",
+              "is_true": true
+            },
+            {
+              "text": "A day on Mars is about 40 minutes longer than a day on Earth.",
+              "is_true": true
+            },
+            {
+              "text": "Mars has rings like Saturn.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mars has no rings. Saturn's rings are the best known in the solar system."
+        },
+        {
+          "statements": [
+            {
+              "text": "Mars has two small moons, Phobos and Deimos.",
+              "is_true": true
+            },
+            {
+              "text": "Mars looks red because of iron oxide dust on its surface.",
+              "is_true": true
+            },
+            {
+              "text": "Mars has more moons than Earth has continents.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mars has two moons. Earth has seven continents."
+        }
+      ]
+    },
+    {
+      "topic": "Jupiter",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Jupiter is the largest planet in the solar system.",
+              "is_true": true
+            },
+            {
+              "text": "Jupiter has more than 90 known moons.",
+              "is_true": true
+            },
+            {
+              "text": "Jupiter is the closest planet to the Sun.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mercury is the closest planet to the Sun."
+        },
+        {
+          "statements": [
+            {
+              "text": "Jupiter's Great Red Spot is a storm larger than Earth.",
+              "is_true": true
+            },
+            {
+              "text": "Jupiter has a faint ring system.",
+              "is_true": true
+            },
+            {
+              "text": "Jupiter is made mainly of rock.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Jupiter is a gas giant made mostly of hydrogen and helium."
+        }
+      ]
+    },
+    {
+      "topic": "Saturn",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Saturn is less dense than water.",
+              "is_true": true
+            },
+            {
+              "text": "Saturn's rings are made mostly of ice.",
+              "is_true": true
+            },
+            {
+              "text": "Saturn is the only planet that spins backwards.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Venus also spins backwards, and Uranus spins on its side."
+        },
+        {
+          "statements": [
+            {
+              "text": "Saturn has the lowest average density of all the planets.",
+              "is_true": true
+            },
+            {
+              "text": "Saturn's moon Titan has a thick atmosphere.",
+              "is_true": true
+            },
+            {
+              "text": "Humans have visited Saturn.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Only robotic probes such as Cassini have visited Saturn."
+        }
+      ]
+    },
+    {
+      "topic": "Venus",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A day on Venus is longer than its year.",
+              "is_true": true
+            },
+            {
+              "text": "Venus is the hottest planet.",
+              "is_true": true
+            },
+            {
+              "text": "Venus has oceans of liquid water.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Venus has a thick carbon dioxide atmosphere, and its surface is far too hot for liquid water."
+        },
+        {
+          "statements": [
+            {
+              "text": "Venus is about the same size as Earth.",
+              "is_true": true
+            },
+            {
+              "text": "Venus has no moons.",
+              "is_true": true
+            },
+            {
+              "text": "Venus has seasons like Earth does.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Venus's axis is almost upright, so it has almost no seasons."
+        }
+      ]
+    },
+    {
+      "topic": "Black holes",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Nothing can escape a black hole once it crosses the event horizon.",
+              "is_true": true
+            },
+            {
+              "text": "The first image of a black hole was released in 2019.",
+              "is_true": true
+            },
+            {
+              "text": "Black holes are the brightest objects in the universe.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Black holes emit no light of their own. Some objects near them, such as quasars, are far brighter."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Milky Way has a supermassive black hole at its centre called Sagittarius A*.",
+              "is_true": true
+            },
+            {
+              "text": "Black holes can form when very massive stars collapse.",
+              "is_true": true
+            },
+            {
+              "text": "Black holes suck in everything in the space around them.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Black holes only pull in what gets close enough. They do not swallow everything nearby."
+        }
+      ]
+    },
+    {
+      "topic": "The Milky Way",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Milky Way is a barred spiral galaxy.",
+              "is_true": true
+            },
+            {
+              "text": "The Milky Way contains hundreds of billions of stars.",
+              "is_true": true
+            },
+            {
+              "text": "The Milky Way is the largest galaxy in the universe.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Milky Way is a fairly average-sized galaxy. Some galaxies are far bigger."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Milky Way and Andromeda are expected to collide in about four billion years.",
+              "is_true": true
+            },
+            {
+              "text": "The Sun orbits the centre of the Milky Way.",
+              "is_true": true
+            },
+            {
+              "text": "The Milky Way is shaped like a perfect sphere.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Milky Way is a flattened disc with spiral arms."
+        }
+      ]
+    },
+    {
+      "topic": "Gravity",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Astronauts on the International Space Station are in freefall.",
+              "is_true": true
+            },
+            {
+              "text": "Gravity on the Moon is about one-sixth of Earth's.",
+              "is_true": true
+            },
+            {
+              "text": "Gravity is strongest in deep space, far from planets.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Gravity weakens with distance, so it is weakest far away from any large mass."
+        },
+        {
+          "statements": [
+            {
+              "text": "Gravity keeps the Moon in orbit around Earth.",
+              "is_true": true
+            },
+            {
+              "text": "Isaac Newton described gravity as an attractive force between masses.",
+              "is_true": true
+            },
+            {
+              "text": "Gravity does not bend light.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Massive objects bend light, which is how gravitational lensing works."
+        }
+      ]
+    },
+    {
+      "topic": "Water",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Water is densest at about 4 degrees Celsius.",
+              "is_true": true
+            },
+            {
+              "text": "Water expands when it freezes.",
+              "is_true": true
+            },
+            {
+              "text": "Boiling water is always 100 degrees Celsius.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The boiling point depends on air pressure, and it is lower at high altitude."
+        },
+        {
+          "statements": [
+            {
+              "text": "Water is a polar molecule.",
+              "is_true": true
+            },
+            {
+              "text": "Water has a high specific heat capacity.",
+              "is_true": true
+            },
+            {
+              "text": "A water molecule is a straight line of three atoms.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A water molecule is bent, with an angle of about 104.5 degrees between the hydrogen atoms."
+        }
+      ]
+    },
+    {
+      "topic": "Salt",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Table salt is sodium chloride.",
+              "is_true": true
+            },
+            {
+              "text": "Salt is an essential nutrient for humans.",
+              "is_true": true
+            },
+            {
+              "text": "Salt is an element on the periodic table.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Salt is a compound. Sodium and chlorine are the elements that make it up."
+        },
+        {
+          "statements": [
+            {
+              "text": "Salt was once used as currency in parts of Africa.",
+              "is_true": true
+            },
+            {
+              "text": "Humans need sodium for their nerves to work properly.",
+              "is_true": true
+            },
+            {
+              "text": "Adding salt to water raises its boiling point a great deal in normal cooking.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Adding salt raises the boiling point only slightly."
+        }
+      ]
+    },
+    {
+      "topic": "Metals",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Mercury is the only metal that is liquid at standard room temperature.",
+              "is_true": true
+            },
+            {
+              "text": "Gold can be beaten into a sheet covering about a square metre from one gram.",
+              "is_true": true
+            },
+            {
+              "text": "Iron is lighter than aluminium.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Aluminium is about three times lighter than iron, bulk for bulk."
+        },
+        {
+          "statements": [
+            {
+              "text": "Gold does not corrode or tarnish in air.",
+              "is_true": true
+            },
+            {
+              "text": "Copper is an excellent conductor of electricity.",
+              "is_true": true
+            },
+            {
+              "text": "Diamond is a type of metal.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Diamond is pure carbon, not a metal."
+        }
+      ]
+    },
+    {
+      "topic": "Glass",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Glass is made mainly from sand.",
+              "is_true": true
+            },
+            {
+              "text": "Glass can be recycled again and again without losing quality.",
+              "is_true": true
+            },
+            {
+              "text": "Old church windows are thicker at the bottom because glass flows over centuries.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Glass does not flow noticeably at room temperature. Uneven panes came from old manufacturing methods."
+        },
+        {
+          "statements": [
+            {
+              "text": "Stained glass gets its colours from metal oxides.",
+              "is_true": true
+            },
+            {
+              "text": "Glass can be made by heating silica sand to very high temperatures.",
+              "is_true": true
+            },
+            {
+              "text": "Tempered glass is made by cooling it very slowly.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Tempered glass is made by rapid cooling, which makes it much stronger."
+        }
+      ]
+    },
+    {
+      "topic": "Electricity",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Benjamin Franklin's 1752 kite experiment linked lightning to electricity.",
+              "is_true": true
+            },
+            {
+              "text": "Most homes use alternating current.",
+              "is_true": true
+            },
+            {
+              "text": "Thomas Edison invented the electric light bulb entirely on his own.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Several inventors made light bulbs before Edison. He made a practical, long-lasting one."
+        },
+        {
+          "statements": [
+            {
+              "text": "Electrons drift slowly through a wire.",
+              "is_true": true
+            },
+            {
+              "text": "A lightning bolt can carry hundreds of millions of volts.",
+              "is_true": true
+            },
+            {
+              "text": "Electricity travels through wires at the speed of sound.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Electrical signals travel close to the speed of light, far faster than sound."
+        }
+      ]
+    },
+    {
+      "topic": "Computers",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Early computers like ENIAC filled entire rooms.",
+              "is_true": true
+            },
+            {
+              "text": "The first computer bug was a real moth found in a relay in 1947.",
+              "is_true": true
+            },
+            {
+              "text": "The first computer was built in the 1990s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The first electronic computers were built in the 1940s."
+        },
+        {
+          "statements": [
+            {
+              "text": "The first computer mouse was made of wood.",
+              "is_true": true
+            },
+            {
+              "text": "Computers process information in binary, using 0s and 1s.",
+              "is_true": true
+            },
+            {
+              "text": "The first computers used silicon chips.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Early computers used vacuum tubes and relays. Silicon chips came in the late 1950s and 1960s."
+        }
+      ]
+    },
+    {
+      "topic": "The internet",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The first message sent over ARPANET was partly the word LO.",
+              "is_true": true
+            },
+            {
+              "text": "The first public website went online in 1991.",
+              "is_true": true
+            },
+            {
+              "text": "The first website was launched in 1975.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Tim Berners-Lee published the first website at CERN in 1991."
+        },
+        {
+          "statements": [
+            {
+              "text": "Email was in use before the World Wide Web.",
+              "is_true": true
+            },
+            {
+              "text": "The @ symbol was chosen for email addresses in 1971.",
+              "is_true": true
+            },
+            {
+              "text": "Wi-Fi was invented before the internet.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The internet began in the late 1960s. Wi-Fi came in the late 1990s."
+        }
+      ]
+    },
+    {
+      "topic": "Smartphones",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The first text message was sent in 1992.",
+              "is_true": true
+            },
+            {
+              "text": "The first iPhone went on sale in 2007.",
+              "is_true": true
+            },
+            {
+              "text": "The first smartphone was released in 2007.",
+              "is_true": false
+            }
+          ],
+          "explanation": "IBM's Simon, released in 1994, is often called the first smartphone."
+        },
+        {
+          "statements": [
+            {
+              "text": "Most smartphones use lithium-ion batteries.",
+              "is_true": true
+            },
+            {
+              "text": "The first handheld mobile phone call was made in 1973.",
+              "is_true": true
+            },
+            {
+              "text": "Smartphones were first developed in Japan in the 1960s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Martin Cooper made the first handheld mobile call in 1973, in New York."
+        }
+      ]
+    },
+    {
+      "topic": "Photography",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The first surviving photograph dates from the 1820s.",
+              "is_true": true
+            },
+            {
+              "text": "Early camera exposures could take several hours.",
+              "is_true": true
+            },
+            {
+              "text": "Digital cameras were invented before film cameras.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Film came first. The first digital camera was built in 1975, about 150 years later."
+        },
+        {
+          "statements": [
+            {
+              "text": "Ansel Adams photographed Yosemite National Park extensively.",
+              "is_true": true
+            },
+            {
+              "text": "The first colour photograph was taken in 1861 by James Clerk Maxwell.",
+              "is_true": true
+            },
+            {
+              "text": "Colour photography was invented in the 1960s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Colour photographs existed by 1861, more than a century before the 1960s."
+        }
+      ]
+    },
+    {
+      "topic": "Cinema and the Oscars",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The first Academy Awards ceremony was held in 1929.",
+              "is_true": true
+            },
+            {
+              "text": "Walt Disney won more Academy Awards than anyone else.",
+              "is_true": true
+            },
+            {
+              "text": "The first Academy Awards were held in 1950.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The first ceremony took place in 1929 in Hollywood."
+        },
+        {
+          "statements": [
+            {
+              "text": "Charlie Chaplin was a famous silent film star.",
+              "is_true": true
+            },
+            {
+              "text": "Many early films were shot in black and white.",
+              "is_true": true
+            },
+            {
+              "text": "The first movies were filmed in colour.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The earliest films were black and white and silent."
+        }
+      ]
+    },
+    {
+      "topic": "Musical instruments",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A piano has 88 keys.",
+              "is_true": true
+            },
+            {
+              "text": "A standard violin has four strings.",
+              "is_true": true
+            },
+            {
+              "text": "A trumpet has seven valves.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A trumpet has three valves."
+        },
+        {
+          "statements": [
+            {
+              "text": "The strings of a cello are tuned in fifths.",
+              "is_true": true
+            },
+            {
+              "text": "A flute is a woodwind instrument, even when it is made of metal.",
+              "is_true": true
+            },
+            {
+              "text": "A concert harp has six strings.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A concert harp has 47 strings."
+        }
+      ]
+    },
+    {
+      "topic": "Classical composers",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Beethoven wrote his Ninth Symphony after becoming almost completely deaf.",
+              "is_true": true
+            },
+            {
+              "text": "Mozart wrote his first symphony at about age eight.",
+              "is_true": true
+            },
+            {
+              "text": "Johann Sebastian Bach was born in Vienna.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Bach was born in Eisenach, Germany. Vienna was where Mozart and Beethoven built their careers."
+        },
+        {
+          "statements": [
+            {
+              "text": "Tchaikovsky wrote the score for The Nutcracker.",
+              "is_true": true
+            },
+            {
+              "text": "Beethoven composed nine symphonies.",
+              "is_true": true
+            },
+            {
+              "text": "Handel wrote The Four Seasons.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Vivaldi wrote The Four Seasons. Handel wrote Messiah."
+        }
+      ]
+    },
+    {
+      "topic": "Shakespeare",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Shakespeare wrote 154 sonnets.",
+              "is_true": true
+            },
+            {
+              "text": "Shakespeare's plays were written mainly in English verse.",
+              "is_true": true
+            },
+            {
+              "text": "Shakespeare wrote most of his plays in French.",
+              "is_true": false
+            }
+          ],
+          "explanation": "They were written in English, often in blank verse."
+        },
+        {
+          "statements": [
+            {
+              "text": "Romeo and Juliet is set in the Italian city of Verona.",
+              "is_true": true
+            },
+            {
+              "text": "Shakespeare's company performed at the Globe Theatre in London.",
+              "is_true": true
+            },
+            {
+              "text": "Shakespeare never wrote a comedy.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Shakespeare wrote many comedies, including A Midsummer Night's Dream."
+        }
+      ]
+    },
+    {
+      "topic": "Famous paintings",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Mona Lisa is painted on a poplar wood panel.",
+              "is_true": true
+            },
+            {
+              "text": "Michelangelo painted the Sistine Chapel ceiling.",
+              "is_true": true
+            },
+            {
+              "text": "Leonardo da Vinci painted the Sistine Chapel ceiling.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Michelangelo painted the ceiling between 1508 and 1512."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Starry Night was painted by Vincent van Gogh.",
+              "is_true": true
+            },
+            {
+              "text": "The Persistence of Memory features melting clocks.",
+              "is_true": true
+            },
+            {
+              "text": "Edvard Munch painted the Mona Lisa.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Leonardo da Vinci painted the Mona Lisa. Munch painted The Scream."
+        }
+      ]
+    },
+    {
+      "topic": "The Eiffel Tower",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Eiffel Tower was built for the 1889 World's Fair.",
+              "is_true": true
+            },
+            {
+              "text": "The Eiffel Tower can grow about 15 centimetres taller in summer.",
+              "is_true": true
+            },
+            {
+              "text": "The Eiffel Tower was built as a permanent radio tower.",
+              "is_true": false
+            }
+          ],
+          "explanation": "It was built as a temporary exhibit and was only meant to stand for about 20 years."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Eiffel Tower stands in Paris.",
+              "is_true": true
+            },
+            {
+              "text": "The tower was designed by the engineering company of Gustave Eiffel.",
+              "is_true": true
+            },
+            {
+              "text": "The Eiffel Tower is made of concrete.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Eiffel Tower is made of wrought iron."
+        }
+      ]
+    },
+    {
+      "topic": "Money and coins",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Canada's one-dollar coin is nicknamed the loonie.",
+              "is_true": true
+            },
+            {
+              "text": "The U.S. penny has Abraham Lincoln on its front.",
+              "is_true": true
+            },
+            {
+              "text": "The Japanese currency is the yuan.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Japan uses the yen. The yuan is the currency of China."
+        },
+        {
+          "statements": [
+            {
+              "text": "Paper money was first used in China.",
+              "is_true": true
+            },
+            {
+              "text": "The euro is used by most countries in the European Union.",
+              "is_true": true
+            },
+            {
+              "text": "Austria uses the Swiss franc.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Austria uses the euro. The Swiss franc is used in Switzerland and Liechtenstein."
+        }
+      ]
+    },
+    {
+      "topic": "Languages",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Mandarin Chinese has the most native speakers of any language.",
+              "is_true": true
+            },
+            {
+              "text": "Spanish is an official language in more than 20 countries.",
+              "is_true": true
+            },
+            {
+              "text": "Arabic is written from left to right, like English.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Arabic is written from right to left."
+        },
+        {
+          "statements": [
+            {
+              "text": "English has borrowed many words from French.",
+              "is_true": true
+            },
+            {
+              "text": "Hindi is widely spoken in India.",
+              "is_true": true
+            },
+            {
+              "text": "Japanese is written using only the Latin alphabet.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Japanese uses kanji, hiragana and katakana."
+        }
+      ]
+    },
+    {
+      "topic": "The alphabet",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The English alphabet has 26 letters.",
+              "is_true": true
+            },
+            {
+              "text": "The word alphabet comes from the Greek letters alpha and beta.",
+              "is_true": true
+            },
+            {
+              "text": "The letter J was part of the original Latin alphabet.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Latin had no J. It was added in the 1500s. The letter W was also a later addition."
+        },
+        {
+          "statements": [
+            {
+              "text": "Hebrew and Arabic are written from right to left.",
+              "is_true": true
+            },
+            {
+              "text": "The Cyrillic alphabet is used for Russian.",
+              "is_true": true
+            },
+            {
+              "text": "The Greek alphabet has 36 letters.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Greek alphabet has 24 letters."
+        }
+      ]
+    },
+    {
+      "topic": "Pi and numbers",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Pi is an irrational number.",
+              "is_true": true
+            },
+            {
+              "text": "A googol is a one followed by 100 zeros.",
+              "is_true": true
+            },
+            {
+              "text": "Pi is exactly 22/7.",
+              "is_true": false
+            }
+          ],
+          "explanation": "22/7 is only an approximation. Pi cannot be written as an exact fraction."
+        },
+        {
+          "statements": [
+            {
+              "text": "Pi is the ratio of a circle's circumference to its diameter.",
+              "is_true": true
+            },
+            {
+              "text": "Pi has been calculated to trillions of digits.",
+              "is_true": true
+            },
+            {
+              "text": "Pi is a whole number.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Pi is about 3.14159 and is not a whole number."
+        }
+      ]
+    },
+    {
+      "topic": "The calendar",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Gregorian calendar was introduced in 1582.",
+              "is_true": true
+            },
+            {
+              "text": "Leap years are needed because a year is about 365.24 days.",
+              "is_true": true
+            },
+            {
+              "text": "Leap years happen every three years.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Leap years happen every four years, except century years not divisible by 400."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Gregorian calendar is the most widely used civil calendar.",
+              "is_true": true
+            },
+            {
+              "text": "The Islamic calendar follows the phases of the Moon.",
+              "is_true": true
+            },
+            {
+              "text": "The Julian calendar was invented in the 1900s.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Julius Caesar introduced the Julian calendar in 46 BC."
+        }
+      ]
+    },
+    {
+      "topic": "Time zones",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Nepal's time zone is UTC+5:45.",
+              "is_true": true
+            },
+            {
+              "text": "China uses one time zone across its whole territory.",
+              "is_true": true
+            },
+            {
+              "text": "Nepal's time zone is 45 minutes ahead of India's.",
+              "is_true": false
+            }
+          ],
+          "explanation": "India is UTC+5:30 and Nepal is UTC+5:45, so Nepal is 15 minutes ahead."
+        },
+        {
+          "statements": [
+            {
+              "text": "Railways helped drive the standardization of time zones.",
+              "is_true": true
+            },
+            {
+              "text": "Most time zones are described as offsets from UTC.",
+              "is_true": true
+            },
+            {
+              "text": "Greenwich Mean Time is the time in Tokyo.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Greenwich Mean Time is the time at the Royal Observatory in London. Tokyo is UTC+9."
+        }
+      ]
+    },
+    {
+      "topic": "Thunder and storms",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Hurricanes are called typhoons in the western Pacific.",
+              "is_true": true
+            },
+            {
+              "text": "Snowflakes typically have six-fold symmetry.",
+              "is_true": true
+            },
+            {
+              "text": "You see the lightning after you hear the thunder.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Light travels faster than sound, so you see the flash first and hear the thunder after."
+        },
+        {
+          "statements": [
+            {
+              "text": "Tornadoes most often occur in the central United States.",
+              "is_true": true
+            },
+            {
+              "text": "Thunder is caused by the rapid heating and expansion of air.",
+              "is_true": true
+            },
+            {
+              "text": "Thunderstorms can only occur in winter.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Thunderstorms are most common in warm months, but can happen in any season."
+        }
+      ]
+    },
+    {
+      "topic": "Rainbows",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A rainbow is a full circle, though we usually see only part of it.",
+              "is_true": true
+            },
+            {
+              "text": "The sun has to be behind you for a rainbow to appear.",
+              "is_true": true
+            },
+            {
+              "text": "Rainbows only appear in the morning.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Rainbows can appear whenever the sun is low behind you and rain is in front of you."
+        },
+        {
+          "statements": [
+            {
+              "text": "In a double rainbow, the colours of the second arc are reversed.",
+              "is_true": true
+            },
+            {
+              "text": "Rainbows form from refraction and reflection of light inside water droplets.",
+              "is_true": true
+            },
+            {
+              "text": "Rainbows are made of raindrops that stick to the sky.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Rainbows come from sunlight inside water droplets, not from raindrops stuck to the sky."
+        }
+      ]
+    },
+    {
+      "topic": "Volcanoes",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Most of the world's active volcanoes lie along the Ring of Fire.",
+              "is_true": true
+            },
+            {
+              "text": "Magma is molten rock found underground.",
+              "is_true": true
+            },
+            {
+              "text": "Lava is usually hotter than magma.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Magma is underground. Once it erupts as lava, it usually cools, so magma is typically hotter."
+        },
+        {
+          "statements": [
+            {
+              "text": "Some volcanoes erupt under the ocean.",
+              "is_true": true
+            },
+            {
+              "text": "Volcanic ash can travel thousands of kilometres.",
+              "is_true": true
+            },
+            {
+              "text": "Volcanoes exist only on land.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Most volcanoes are underwater, mainly along the mid-ocean ridges."
+        }
+      ]
+    },
+    {
+      "topic": "Oceans",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The Pacific is the largest ocean.",
+              "is_true": true
+            },
+            {
+              "text": "More than 70 percent of Earth's surface is ocean.",
+              "is_true": true
+            },
+            {
+              "text": "The Arctic Ocean is the deepest ocean.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The Pacific is the deepest, with the Mariana Trench. The Arctic is the shallowest."
+        },
+        {
+          "statements": [
+            {
+              "text": "The ocean is salty because rivers carry dissolved minerals to the sea.",
+              "is_true": true
+            },
+            {
+              "text": "Coral reefs need warm, shallow water to grow.",
+              "is_true": true
+            },
+            {
+              "text": "The ocean has no currents.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Ocean currents move huge volumes of water around the world."
+        }
+      ]
+    },
+    {
+      "topic": "Dinosaurs",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Tyrannosaurus rex lived in the late Cretaceous.",
+              "is_true": true
+            },
+            {
+              "text": "Birds are the living descendants of dinosaurs.",
+              "is_true": true
+            },
+            {
+              "text": "Stegosaurus lived at the same time as Tyrannosaurus rex.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Stegosaurus lived in the Jurassic, about 80 million years before T. rex."
+        },
+        {
+          "statements": [
+            {
+              "text": "Some dinosaurs had feathers.",
+              "is_true": true
+            },
+            {
+              "text": "The asteroid that helped end the dinosaurs struck near Mexico's Yucatan Peninsula.",
+              "is_true": true
+            },
+            {
+              "text": "Dinosaurs were mammals.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Dinosaurs were reptiles. Birds are their living descendants."
+        }
+      ]
+    },
+    {
+      "topic": "Earth's history",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Earth is about 4.5 billion years old.",
+              "is_true": true
+            },
+            {
+              "text": "Sharks are older than trees.",
+              "is_true": true
+            },
+            {
+              "text": "Humans and non-bird dinosaurs lived at the same time.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Non-bird dinosaurs died out about 66 million years ago. Modern humans appeared roughly 300,000 years ago."
+        },
+        {
+          "statements": [
+            {
+              "text": "Earth's early atmosphere had very little free oxygen.",
+              "is_true": true
+            },
+            {
+              "text": "The Moon probably formed after a Mars-sized object collided with Earth.",
+              "is_true": true
+            },
+            {
+              "text": "Earth has always had the same continents.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The continents have drifted over hundreds of millions of years."
+        }
+      ]
+    },
+    {
+      "topic": "Dogs",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A dog's sense of smell is far better than a human's.",
+              "is_true": true
+            },
+            {
+              "text": "Dogs can see some colours, mostly blues and yellows.",
+              "is_true": true
+            },
+            {
+              "text": "Dogs see only in black and white.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Dogs see blues and yellows well, but they can see colour. They do not see only black and white."
+        },
+        {
+          "statements": [
+            {
+              "text": "Dogs were domesticated from wolves.",
+              "is_true": true
+            },
+            {
+              "text": "The Chihuahua is one of the smallest dog breeds.",
+              "is_true": true
+            },
+            {
+              "text": "Dogs cannot learn words.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Many dogs learn dozens of words, and some learn hundreds."
+        }
+      ]
+    },
+    {
+      "topic": "Elephants",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Elephants can recognise themselves in a mirror.",
+              "is_true": true
+            },
+            {
+              "text": "An elephant's trunk contains tens of thousands of muscles.",
+              "is_true": true
+            },
+            {
+              "text": "Elephants can jump higher than a horse.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Elephants cannot jump at all, because all four feet never leave the ground together."
+        },
+        {
+          "statements": [
+            {
+              "text": "Elephants can communicate using low-frequency rumbles.",
+              "is_true": true
+            },
+            {
+              "text": "An elephant pregnancy lasts about 22 months.",
+              "is_true": true
+            },
+            {
+              "text": "Elephants are the fastest land animals.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Cheetahs are the fastest land animals. Elephants are the largest."
+        }
+      ]
+    },
+    {
+      "topic": "Ants",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Ants have six legs.",
+              "is_true": true
+            },
+            {
+              "text": "Some ant colonies have millions of members.",
+              "is_true": true
+            },
+            {
+              "text": "Ants have five legs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Adult ants have six legs, like all insects."
+        },
+        {
+          "statements": [
+            {
+              "text": "Some ants farm aphids for the sugary honeydew they produce.",
+              "is_true": true
+            },
+            {
+              "text": "Army ants move in large groups and raid other colonies.",
+              "is_true": true
+            },
+            {
+              "text": "All ants have wings.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Only reproductive males and queens have wings."
+        }
+      ]
+    },
+    {
+      "topic": "Spiders",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Spiders are arachnids, not insects.",
+              "is_true": true
+            },
+            {
+              "text": "Spiders have eight legs.",
+              "is_true": true
+            },
+            {
+              "text": "Spiders are a type of insect.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Insects have six legs and three body sections. Spiders have eight legs and two body sections."
+        },
+        {
+          "statements": [
+            {
+              "text": "Most spiders are venomous, but very few are dangerous to humans.",
+              "is_true": true
+            },
+            {
+              "text": "Spiders make silk from glands in their abdomens.",
+              "is_true": true
+            },
+            {
+              "text": "Spiders eat only plants.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Spiders are predators that eat insects and other small animals."
+        }
+      ]
+    },
+    {
+      "topic": "Sharks",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The whale shark is the largest fish in the world.",
+              "is_true": true
+            },
+            {
+              "text": "Sharks can sense the electrical fields of their prey.",
+              "is_true": true
+            },
+            {
+              "text": "All sharks must keep swimming or they will sink.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Some sharks, such as nurse sharks, rest on the seabed and pump water over their gills."
+        },
+        {
+          "statements": [
+            {
+              "text": "Sharks have existed for hundreds of millions of years.",
+              "is_true": true
+            },
+            {
+              "text": "Sharks have skeletons made of cartilage.",
+              "is_true": true
+            },
+            {
+              "text": "Sharks are mammals.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Sharks are fish with cartilage skeletons."
+        }
+      ]
+    },
+    {
+      "topic": "Whales",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The blue whale is the largest animal known to have lived.",
+              "is_true": true
+            },
+            {
+              "text": "Whales breathe air through a blowhole.",
+              "is_true": true
+            },
+            {
+              "text": "Whales are a type of fish.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Whales are mammals. They breathe air and feed their young milk."
+        },
+        {
+          "statements": [
+            {
+              "text": "Humpback whales sing complex songs.",
+              "is_true": true
+            },
+            {
+              "text": "Killer whales are the largest members of the dolphin family.",
+              "is_true": true
+            },
+            {
+              "text": "Whales breathe using gills, like fish.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Whales breathe air using lungs."
+        }
+      ]
+    },
+    {
+      "topic": "Owls",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Owls cannot move their eyeballs within their sockets.",
+              "is_true": true
+            },
+            {
+              "text": "Some owls have ears at different heights on their heads.",
+              "is_true": true
+            },
+            {
+              "text": "Owls can turn their heads a full 360 degrees.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Owls can turn their heads about 270 degrees, but not all the way around."
+        },
+        {
+          "statements": [
+            {
+              "text": "Owls have specially shaped feathers that make their flight nearly silent.",
+              "is_true": true
+            },
+            {
+              "text": "Barn owls have excellent hearing.",
+              "is_true": true
+            },
+            {
+              "text": "Owls are active mainly at midday.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Most owls hunt at night or at dusk."
+        }
+      ]
+    },
+    {
+      "topic": "Hummingbirds",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Hummingbirds are one of the only birds that can fly backwards.",
+              "is_true": true
+            },
+            {
+              "text": "Some hummingbirds beat their wings 50 to 80 times a second.",
+              "is_true": true
+            },
+            {
+              "text": "Hummingbirds cannot hover.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Hovering in place is one of the hummingbird's best-known skills."
+        },
+        {
+          "statements": [
+            {
+              "text": "Hummingbirds drink nectar using a long, specialised tongue.",
+              "is_true": true
+            },
+            {
+              "text": "Hummingbirds can enter a state of torpor overnight to save energy.",
+              "is_true": true
+            },
+            {
+              "text": "Hummingbirds only eat insects.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Hummingbirds feed mainly on nectar, with small insects for protein."
+        }
+      ]
+    },
+    {
+      "topic": "Ostriches",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "An ostrich's eye is bigger than its brain.",
+              "is_true": true
+            },
+            {
+              "text": "Ostriches cannot fly.",
+              "is_true": true
+            },
+            {
+              "text": "Ostriches bury their heads in sand to hide from danger.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Ostriches do not bury their heads. They lower their heads to the ground to feed or check on eggs."
+        },
+        {
+          "statements": [
+            {
+              "text": "Ostriches are the largest living birds.",
+              "is_true": true
+            },
+            {
+              "text": "An ostrich can run at up to about 70 kilometres per hour.",
+              "is_true": true
+            },
+            {
+              "text": "An ostrich egg is smaller than a chicken egg.",
+              "is_true": false
+            }
+          ],
+          "explanation": "An ostrich egg is much larger than a chicken egg."
+        }
+      ]
+    },
+    {
+      "topic": "Turtles",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Some turtles can breathe through their cloaca.",
+              "is_true": true
+            },
+            {
+              "text": "Sea turtles return to the beaches where they hatched to lay eggs.",
+              "is_true": true
+            },
+            {
+              "text": "Turtles are born without a shell.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Baby turtles have a shell from the moment they hatch, and it grows with them."
+        },
+        {
+          "statements": [
+            {
+              "text": "Turtles have existed for more than 200 million years.",
+              "is_true": true
+            },
+            {
+              "text": "Some turtles live for more than 100 years.",
+              "is_true": true
+            },
+            {
+              "text": "Turtles have teeth in their mouths.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Turtles have beaks, not teeth."
+        }
+      ]
+    },
+    {
+      "topic": "Trees",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Trees release oxygen during photosynthesis.",
+              "is_true": true
+            },
+            {
+              "text": "Some bristlecone pines are thousands of years old.",
+              "is_true": true
+            },
+            {
+              "text": "Coast redwoods grow only in Europe.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Coast redwoods grow along the west coast of North America."
+        },
+        {
+          "statements": [
+            {
+              "text": "Trees grow in both tropical and cold climates.",
+              "is_true": true
+            },
+            {
+              "text": "Tree rings can reveal how old a tree is.",
+              "is_true": true
+            },
+            {
+              "text": "Trees grow only from the top.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Trees grow at the tips of their branches and roots, and they thicken from the inside."
+        }
+      ]
+    },
+    {
+      "topic": "Fungi",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Fungi are a kingdom of their own, separate from plants and animals.",
+              "is_true": true
+            },
+            {
+              "text": "Mushrooms are more closely related to animals than to plants.",
+              "is_true": true
+            },
+            {
+              "text": "Mushrooms make their own food using sunlight.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Fungi cannot photosynthesise. They absorb nutrients from whatever they grow on."
+        },
+        {
+          "statements": [
+            {
+              "text": "The antibiotic penicillin comes from a fungus.",
+              "is_true": true
+            },
+            {
+              "text": "Yeast is a single-celled fungus.",
+              "is_true": true
+            },
+            {
+              "text": "Lichens are a type of moss.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Lichens are partnerships between a fungus and an alga or cyanobacterium."
+        }
+      ]
+    },
+    {
+      "topic": "Roses and flowers",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Roses belong to the rose family.",
+              "is_true": true
+            },
+            {
+              "text": "Orchids are one of the largest flowering plant families.",
+              "is_true": true
+            },
+            {
+              "text": "Roses belong to the lily family.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Roses are in the rose family, Rosaceae."
+        },
+        {
+          "statements": [
+            {
+              "text": "A sunflower head is made up of many small flowers.",
+              "is_true": true
+            },
+            {
+              "text": "Orchids typically have three petals.",
+              "is_true": true
+            },
+            {
+              "text": "Tulips grow only from seeds, never from bulbs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Tulips grow from bulbs, which is how most gardeners plant them."
+        }
+      ]
+    },
+    {
+      "topic": "Nuts and legumes",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Peanuts are legumes, not true nuts.",
+              "is_true": true
+            },
+            {
+              "text": "Cashews are related to poison ivy.",
+              "is_true": true
+            },
+            {
+              "text": "Peanuts grow on roots underground.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Peanut pods form underground on a stalk, not on the roots."
+        },
+        {
+          "statements": [
+            {
+              "text": "Almonds are a major crop in California.",
+              "is_true": true
+            },
+            {
+              "text": "Pistachios and cashews belong to the same plant family.",
+              "is_true": true
+            },
+            {
+              "text": "Pistachios are legumes, like peas.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Pistachios are drupes in the cashew family. Peas and lentils are legumes."
+        }
+      ]
+    },
+    {
+      "topic": "Cheese",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The holes in Swiss cheese come from gas made by bacteria.",
+              "is_true": true
+            },
+            {
+              "text": "Parmigiano-Reggiano can be aged for more than two years.",
+              "is_true": true
+            },
+            {
+              "text": "Mozzarella is made only from goat's milk.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mozzarella is usually made from cow's milk or water buffalo milk."
+        },
+        {
+          "statements": [
+            {
+              "text": "Roquefort is a blue cheese made from sheep's milk.",
+              "is_true": true
+            },
+            {
+              "text": "Cheese is made by curdling milk with rennet or acid.",
+              "is_true": true
+            },
+            {
+              "text": "Cheddar is named after a Dutch city.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Cheddar is named after a village in Somerset, England."
+        }
+      ]
+    },
+    {
+      "topic": "Blood",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Blood is red because of the iron in haemoglobin.",
+              "is_true": true
+            },
+            {
+              "text": "Type O negative blood can be given to almost anyone in an emergency.",
+              "is_true": true
+            },
+            {
+              "text": "Blood in your veins is blue until it touches the air.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Blood is always red. Veins look blue because of how light passes through the skin."
+        },
+        {
+          "statements": [
+            {
+              "text": "Blood makes up about 7 to 8 percent of body weight.",
+              "is_true": true
+            },
+            {
+              "text": "Platelets help blood clot.",
+              "is_true": true
+            },
+            {
+              "text": "Plasma is the red part of blood.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Red blood cells make blood red. Plasma is the pale, straw-coloured liquid."
+        }
+      ]
+    },
+    {
+      "topic": "Soccer",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A standard soccer match is 90 minutes of play.",
+              "is_true": true
+            },
+            {
+              "text": "The World Cup is held every four years.",
+              "is_true": true
+            },
+            {
+              "text": "Goalkeepers can use their hands anywhere on the pitch.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Goalkeepers can only use their hands inside their own penalty area."
+        },
+        {
+          "statements": [
+            {
+              "text": "Each soccer team has 11 players on the field.",
+              "is_true": true
+            },
+            {
+              "text": "A penalty kick is taken from 12 yards, or 11 metres.",
+              "is_true": true
+            },
+            {
+              "text": "A soccer match is divided into four quarters.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A soccer match has two halves of 45 minutes each."
+        }
+      ]
+    },
+    {
+      "topic": "Basketball",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "James Naismith invented basketball in 1891.",
+              "is_true": true
+            },
+            {
+              "text": "A basketball hoop is 10 feet high.",
+              "is_true": true
+            },
+            {
+              "text": "A basketball hoop is 12 feet high.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The hoop is 10 feet, or 3.05 metres, above the court."
+        },
+        {
+          "statements": [
+            {
+              "text": "An NBA game is 48 minutes of play.",
+              "is_true": true
+            },
+            {
+              "text": "A player must dribble when moving with the ball.",
+              "is_true": true
+            },
+            {
+              "text": "The NBA three-point line is 12 feet from the hoop.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The NBA three-point line is 23 feet 9 inches from the hoop."
+        }
+      ]
+    },
+    {
+      "topic": "Tennis",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Wimbledon is played on grass.",
+              "is_true": true
+            },
+            {
+              "text": "Matches are played best of three or best of five sets.",
+              "is_true": true
+            },
+            {
+              "text": "Wimbledon is played on clay courts.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Wimbledon uses grass courts. Clay is used at the French Open."
+        },
+        {
+          "statements": [
+            {
+              "text": "Tennis scores run 15, 30, 40 and then game.",
+              "is_true": true
+            },
+            {
+              "text": "Many sets are decided by a tie-break at six games all.",
+              "is_true": true
+            },
+            {
+              "text": "A tennis net is taller at the centre than at the posts.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The net is lower at the centre (about 0.91 m) than at the posts (about 1.07 m)."
+        }
+      ]
+    },
+    {
+      "topic": "Cricket",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A Test match can last up to five days.",
+              "is_true": true
+            },
+            {
+              "text": "Twenty20 is cricket's shortest format.",
+              "is_true": true
+            },
+            {
+              "text": "There are eight balls in a cricket over.",
+              "is_true": false
+            }
+          ],
+          "explanation": "An over has six balls."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Ashes is a famous Test series between England and Australia.",
+              "is_true": true
+            },
+            {
+              "text": "Cricket bats are usually made from willow.",
+              "is_true": true
+            },
+            {
+              "text": "A cricket ball is made entirely of rubber.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A cricket ball has a cork core wrapped in leather."
+        }
+      ]
+    },
+    {
+      "topic": "The marathon",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The marathon distance is 42.195 kilometres.",
+              "is_true": true
+            },
+            {
+              "text": "The marathon is named after the town of Marathon in Greece.",
+              "is_true": true
+            },
+            {
+              "text": "The marathon distance was set by the Olympics in 1900.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The distance of 26.2 miles was fixed at the 1908 London Olympics."
+        },
+        {
+          "statements": [
+            {
+              "text": "The first modern marathon was run at the 1896 Athens Olympics.",
+              "is_true": true
+            },
+            {
+              "text": "Eliud Kipchoge ran a marathon in under two hours in 2019.",
+              "is_true": true
+            },
+            {
+              "text": "Marathons have always been 20 miles long.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The distance was standardized at 26.2 miles, or 42.195 km, at the 1908 London Olympics."
+        }
+      ]
+    },
+    {
+      "topic": "Swimming",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Swimming was part of the first modern Olympic Games in 1896.",
+              "is_true": true
+            },
+            {
+              "text": "Michael Phelps won 23 Olympic gold medals.",
+              "is_true": true
+            },
+            {
+              "text": "Swimming was not part of the 1896 Olympics.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Swimming was held at the 1896 Athens Games, in open water in the sea."
+        },
+        {
+          "statements": [
+            {
+              "text": "Many competitive swimmers wear caps to reduce drag.",
+              "is_true": true
+            },
+            {
+              "text": "Freestyle is generally the fastest of the four main swimming strokes.",
+              "is_true": true
+            },
+            {
+              "text": "Backstroke is swum facing the bottom of the pool.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Backstroke is swum on the back, facing up."
+        }
+      ]
+    },
+    {
+      "topic": "Golf",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A standard golf course has 18 holes.",
+              "is_true": true
+            },
+            {
+              "text": "The dimples on a golf ball reduce air drag.",
+              "is_true": true
+            },
+            {
+              "text": "Every golf ball has exactly 200 dimples.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Golf balls have roughly 300 to 500 dimples, depending on the design."
+        },
+        {
+          "statements": [
+            {
+              "text": "Golf was being played in Scotland in the 1400s.",
+              "is_true": true
+            },
+            {
+              "text": "The Masters is held at Augusta National.",
+              "is_true": true
+            },
+            {
+              "text": "A standard set of golf clubs has 30 clubs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A player can carry no more than 14 clubs in a round."
+        }
+      ]
+    },
+    {
+      "topic": "US states",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Alaska is the largest U.S. state by area.",
+              "is_true": true
+            },
+            {
+              "text": "Hawaii is the only U.S. state made entirely of islands.",
+              "is_true": true
+            },
+            {
+              "text": "Texas is the largest U.S. state by area.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Alaska is more than twice the size of Texas."
+        },
+        {
+          "statements": [
+            {
+              "text": "Rhode Island is the smallest U.S. state by area.",
+              "is_true": true
+            },
+            {
+              "text": "Wyoming has the smallest population of any U.S. state.",
+              "is_true": true
+            },
+            {
+              "text": "California is the least populous U.S. state.",
+              "is_true": false
+            }
+          ],
+          "explanation": "California is the most populous U.S. state."
+        }
+      ]
+    },
+    {
+      "topic": "Baseball",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A baseball has about 108 stitches.",
+              "is_true": true
+            },
+            {
+              "text": "Each team fields nine players.",
+              "is_true": true
+            },
+            {
+              "text": "A standard Major League game has 10 innings.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A standard game has nine innings."
+        },
+        {
+          "statements": [
+            {
+              "text": "Baseball is often called America's pastime.",
+              "is_true": true
+            },
+            {
+              "text": "The bases are arranged in the shape of a diamond.",
+              "is_true": true
+            },
+            {
+              "text": "A home run is worth two runs.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A home run scores the batter plus any runners already on base."
+        }
+      ]
+    },
+    {
+      "topic": "Rugby",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A rugby union match is played with an oval ball.",
+              "is_true": true
+            },
+            {
+              "text": "Rugby league teams have 13 players on the field.",
+              "is_true": true
+            },
+            {
+              "text": "Rugby union teams have 13 players on the field.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Union teams have 15 players on the field. League teams have 13."
+        },
+        {
+          "statements": [
+            {
+              "text": "Rugby union was said to have begun at Rugby School in England.",
+              "is_true": true
+            },
+            {
+              "text": "A try is worth five points in rugby union.",
+              "is_true": true
+            },
+            {
+              "text": "A try is worth seven points in rugby union.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A try is worth five points, and a conversion is worth two more."
+        }
+      ]
+    },
+    {
+      "topic": "American football",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "A touchdown is worth six points.",
+              "is_true": true
+            },
+            {
+              "text": "The field between the two end zones is 100 yards long.",
+              "is_true": true
+            },
+            {
+              "text": "A field goal is worth five points.",
+              "is_true": false
+            }
+          ],
+          "explanation": "A field goal is worth three points."
+        },
+        {
+          "statements": [
+            {
+              "text": "The Super Bowl is the championship game of the NFL.",
+              "is_true": true
+            },
+            {
+              "text": "Each side has 11 players on the field at a time.",
+              "is_true": true
+            },
+            {
+              "text": "An NFL game is played in six 10-minute quarters.",
+              "is_true": false
+            }
+          ],
+          "explanation": "An NFL game has four 15-minute quarters, so 60 minutes of play."
+        }
+      ]
+    },
+    {
+      "topic": "Cycling",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "The yellow jersey marks the overall leader of the Tour de France.",
+              "is_true": true
+            },
+            {
+              "text": "The Tour de France is usually held in July.",
+              "is_true": true
+            },
+            {
+              "text": "The Tour de France was first held in 1990.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The first Tour de France was held in 1903."
+        },
+        {
+          "statements": [
+            {
+              "text": "The green jersey in the Tour de France goes to the points leader.",
+              "is_true": true
+            },
+            {
+              "text": "Cyclists in races are required to wear helmets.",
+              "is_true": true
+            },
+            {
+              "text": "Cycling races are never held on mountains.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Mountain stages are a major part of the Tour de France."
+        }
+      ]
+    },
+    {
+      "topic": "World capitals",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Wellington is the capital of New Zealand.",
+              "is_true": true
+            },
+            {
+              "text": "Brasília is the capital of Brazil.",
+              "is_true": true
+            },
+            {
+              "text": "Rio de Janeiro is the capital of Brazil.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Brasília replaced Rio de Janeiro as the capital in 1960."
+        },
+        {
+          "statements": [
+            {
+              "text": "Canberra is the capital of Australia.",
+              "is_true": true
+            },
+            {
+              "text": "Ottawa is the capital of Canada.",
+              "is_true": true
+            },
+            {
+              "text": "Istanbul is the capital of Turkey.",
+              "is_true": false
+            }
+          ],
+          "explanation": "The capital of Turkey is Ankara."
+        }
+      ]
+    },
+    {
+      "topic": "Inventors",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Ada Lovelace wrote what is often considered the first computer program.",
+              "is_true": true
+            },
+            {
+              "text": "Marie Curie won Nobel Prizes in two different sciences.",
+              "is_true": true
+            },
+            {
+              "text": "Alexander Graham Bell invented the telephone in 1920.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Bell patented the telephone in 1876."
+        },
+        {
+          "statements": [
+            {
+              "text": "Johannes Gutenberg's printing press used movable metal type.",
+              "is_true": true
+            },
+            {
+              "text": "The Wright brothers made the first controlled, powered airplane flight in 1903.",
+              "is_true": true
+            },
+            {
+              "text": "Thomas Edison invented the telephone.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Alexander Graham Bell invented the telephone, not Edison."
+        }
+      ]
+    },
+    {
+      "topic": "Famous scientists",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Isaac Newton published his laws of motion in 1687.",
+              "is_true": true
+            },
+            {
+              "text": "Charles Darwin published On the Origin of Species in 1859.",
+              "is_true": true
+            },
+            {
+              "text": "Albert Einstein won his Nobel Prize for the theory of relativity.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Einstein's 1921 Nobel Prize was for explaining the photoelectric effect."
+        },
+        {
+          "statements": [
+            {
+              "text": "Marie Curie discovered the elements polonium and radium.",
+              "is_true": true
+            },
+            {
+              "text": "Galileo was put on trial by the Church over his support for a Sun-centred solar system.",
+              "is_true": true
+            },
+            {
+              "text": "Louis Pasteur discovered gravity.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Newton is credited with describing gravity. Pasteur worked on germ theory and vaccines."
+        }
+      ]
+    },
+    {
+      "topic": "Medicine",
+      "questions": [
+        {
+          "statements": [
+            {
+              "text": "Alexander Fleming discovered penicillin in 1928.",
+              "is_true": true
+            },
+            {
+              "text": "Vaccines train the immune system without causing the full disease.",
+              "is_true": true
+            },
+            {
+              "text": "Antibiotics are effective against viruses like the common cold.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Antibiotics fight bacteria. Colds are caused by viruses."
+        },
+        {
+          "statements": [
+            {
+              "text": "Insulin was first used as a treatment for diabetes in 1922.",
+              "is_true": true
+            },
+            {
+              "text": "Smallpox was declared eradicated in 1980.",
+              "is_true": true
+            },
+            {
+              "text": "Aspirin is an antibiotic.",
+              "is_true": false
+            }
+          ],
+          "explanation": "Aspirin is a painkiller and anti-inflammatory. It is not an antibiotic."
+        }
+      ]
+    }
+  ]
+}

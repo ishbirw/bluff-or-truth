@@ -17,7 +17,18 @@ npm start
 2. Each player scans the QR code and joins from their phone. Phones and laptop must be on the same Wi-Fi.
 3. With 3 to 8 phones connected, press **Start game**.
 
-Without an API key, the game still runs with a built-in set of facts, and the host screen says so.
+Without an API key, the game runs on the built-in deck of 100 topics in `data/deck.json`, and the host screen says so. No key or subscription is needed for that.
+
+## How a game flows
+
+1. **Lobby.** The host opens the home page and shows the QR code. Phones join at `/play` and get a default name, which players can change. A game needs 3 to 8 phones connected to start. Once it starts, new phones are turned away, but a phone that drops out can rejoin with the same device.
+2. **Topic vote.** The host screen shows six topics, and each phone votes for one. The vote locks when every connected phone has voted, or when the host presses **Lock topic vote**. Ties are broken at random.
+3. **Statements.** The winning topic is turned into three statements, two true and one bluff. With an API key, Claude writes them. Without one, the server picks an unused question for that topic from `data/deck.json`. If statements cannot be made, the round is skipped and the host sees a notice.
+4. **Bluff vote.** Phones show the three statements. Players tap the one they think is the bluff. They can change their answer until the reveal. The vote reveals itself when every connected phone has voted, or when the host presses **Reveal the bluff**.
+5. **Reveal.** The bluff is marked, with its explanation and each player's answer. Every correct vote scores one point. The host presses **Next round**, or **Finish game** if the game is over.
+6. **End.** The game ends when a player reaches 5 points and is strictly ahead. A tie at the top carries on. The host can then press **Back to lobby**. Scores reset, and phones that dropped out are removed.
+
+The host can **Skip this round** at any time before the reveal. A skipped round scores nothing. **End game** returns to the lobby at any time.
 
 ## Adding your API key
 
@@ -65,7 +76,7 @@ The tests cover the game rules, the AI reply checks and a full round played over
 - `server.js`: HTTP and WebSocket server. Owns the AI calls and the round flow.
 - `lib/game.js`: pure game logic (no I/O, no timers).
 - `lib/ai.js`: Claude calls, reply checks, and the built-in fallback.
-- `data/fallback.json`: built-in topics and statements, used without an API key or when a call fails.
+- `data/deck.json`: 100 built-in topics with two questions each. A question is two truths, one bluff and an explanation. Used without an API key or when a call fails.
 - `public/host.html`, `host.js`: projector screen.
 - `public/play.html`, `play.js`: phone screen.
 - `public/style.css`: shared styles.

@@ -88,3 +88,19 @@ test('a topic with no built-in statements and no AI is an error the server can h
   const ai = createAI({ apiKey: '', log: () => {} });
   await assert.rejects(() => ai.generateStatements('Not a real topic'), /no built-in statements/);
 });
+
+test('the built-in deck avoids questions already asked this game', async () => {
+  const ai = createAI({ apiKey: '', log: () => {} });
+  const first = await ai.generateStatements('Honey');
+  const second = await ai.generateStatements('Honey', [first.questionKey]);
+  assert.notEqual(second.questionKey, first.questionKey);
+});
+
+test('once every question on a topic is used, the deck still answers', async () => {
+  const ai = createAI({ apiKey: '', log: () => {} });
+  const a = await ai.generateStatements('Honey');
+  const b = await ai.generateStatements('Honey', [a.questionKey]);
+  const result = await ai.generateStatements('Honey', [a.questionKey, b.questionKey]);
+  assert.equal(result.source, 'fallback');
+  assert.equal(result.items.length, 3);
+});

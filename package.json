@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test test/game.test.js test/ai.test.js test/server.test.js"
+    "test": "node --test test/game.test.js test/ai.test.js test/deck.test.js test/server.test.js"
   },
   "license": "ISC",
   "private": true,

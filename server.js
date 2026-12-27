@@ -130,9 +130,9 @@ function loadTopics() {
 }
 
 function loadStatements(id, topic) {
-  ai.generateStatements(topic)
-    .then(({ items, explanation, source }) => {
-      if (game.setStatements(id, items, explanation, source).ok) broadcast();
+  ai.generateStatements(topic, game.usedQuestions)
+    .then(({ items, explanation, source, questionKey }) => {
+      if (game.setStatements(id, items, explanation, source, questionKey).ok) broadcast();
     })
     .catch((err) => {
       console.error(err);
